@@ -878,10 +878,10 @@
         720,
         405
       ],
-      "bytes": 50550,
-      "kb": 49.4,
-      "rgb_std": 73.71,
-      "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2422/5c981629f2c3310de66b7191a70b288f810e62379e3b4ae3.png",
+      "bytes": 18658,
+      "kb": 18.2,
+      "rgb_std": 64.94,
+      "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1910/09a9b373ea70f134fa0791b78ea4ef1a2f5148de45f95449.jpg",
       "fallback_kind": "official"
     },
     "arc_raiders": {
@@ -1192,14 +1192,14 @@
       "path": "assets/logos/endfield.png",
       "kr": false,
       "dims": [
-        440,
-        95
+        306,
+        160
       ],
-      "bytes": 12966,
-      "kb": 12.7,
-      "lum": 161.0,
+      "bytes": 5739,
+      "kb": 5.6,
+      "lum": 177.0,
       "plate": "dark",
-      "source_url": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/title.70f57a1c.png",
+      "source_url": "https://static.wikia.nocookie.net/mrfz/images/3/31/Arknights_Endfield_logo.png/revision/latest",
       "fallback_kind": "official"
     },
     "wolverine": {
@@ -1748,9 +1748,9 @@
     }
   },
   "totals": {
-    "total_bytes": 3256538,
-    "total_kb": 3180.2,
-    "total_mb": 3.106,
+    "total_bytes": 3217419,
+    "total_kb": 3142.0,
+    "total_mb": 3.068,
     "breakdown": {
       "brand": {
         "count": 6,
@@ -1764,13 +1764,13 @@
       },
       "heroes": {
         "count": 77,
-        "bytes": 1894792,
-        "kb": 1850.4
+        "bytes": 1862900,
+        "kb": 1819.2
       },
       "logos": {
         "count": 36,
-        "bytes": 372696,
-        "kb": 364.0
+        "bytes": 365469,
+        "kb": 356.9
       },
       "portraits": {
         "count": 21,
