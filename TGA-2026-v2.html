@@ -5279,17 +5279,17 @@ body.tga-editing .tga-slide.active [contenteditable="true"] {
     applyElementTransform(box, -120, -40, 1);
     activeSlide.appendChild(box);
     selectElement(box);
-    startTextEditing(box);
+    startTextEditing(box, true);
     saveSlideEdit(current);
   }
 
-  function startTextEditing(el) {
+  function startTextEditing(el, skipUndo) {
     if (!el) return;
     if (el.tagName && el.tagName.toLowerCase() === 'img') {
       showToast('이미지는 드래그로 이동하거나 확대/축소할 수 있어');
       return;
     }
-    pushUndo(current);
+    if (!skipUndo) pushUndo(current);
     editingTextEl = el;
     el.setAttribute('contenteditable', 'true');
     el.focus();
