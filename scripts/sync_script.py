@@ -325,6 +325,18 @@ def apply_26_to_34_migration(text: str) -> str:
         "| **Vindictus: Defying Fate** | **빈딕투스: 디파잉 페이트** | 넥슨 | 히어로(`vindictus.webp`) | *마비노기 영웅전* 기반 싱글 액션 RPG |",
         "| **Vindictus: Defying Fate** | **빈딕투스: 디파잉 페이트** | 넥슨 | `assets/heroes/vindictus.webp` · `assets/logos/vindictus.png` | *마비노기 영웅전* 기반 싱글 액션 RPG |",
     )
+    text = text.replace(
+        "| **Wuthering Waves** | **명조: 워더링 웨이브** | Kuro Games | 별도 에셋 미포함(텍스트/UI 표기) | **Players' Voice** 팬 투표 결선에서 *GTA VI* 대항마 |",
+        "| **Wuthering Waves** | **명조: 워더링 웨이브** | Kuro Games | `assets/heroes/wuthering_waves.webp` | **Players' Voice** 팬 투표 결선에서 *GTA VI* 대항마 |",
+    )
+    text = text.replace(
+        "| **킹덤 하츠 4** (*Kingdom Hearts IV*) | **출전 예상 루머** | 3막 디즈니+ 생중계 연계 맥락·오랜 공백 후 등판 예상 | 텍스트 표기 | 디즈니+ 중계와 엮어 무리하게 확정 보도하지 않음 |",
+        "| **킹덤 하츠 4** (*Kingdom Hearts IV*) | **출전 유력 (TIER S · EIDR 5분 예고편)** | 3막 디즈니+ 생중계 연계 맥락·EIDR `PT5M` 레코드 포착 | `assets/heroes/kh4.webp` · `assets/logos/kh4.png` | 디즈니+ EIDR 물증 기반 설명 · 실제 영상 송출 전 최종 확인 |",
+    )
+    text = text.replace(
+        "| **심슨 히트 앤 런** (*The Simpsons: Hit & Run*) | **직전 유출 (EIDR 기반 루머)** | EIDR 유출 리스트 포함 | 텍스트 표기 | 팬덤 향수 자극 포인트이나 공식 로고 뜰 때까지 유보 |",
+        "| **심슨 히트 앤 런** (*The Simpsons: Hit & Run*) | **직전 유출 (TIER S · EIDR 기반)** | 디즈니+ EIDR 연속 등록 코드 포착 | `assets/heroes/simpsons_hitrun.webp` · `assets/logos/simpsons_hitrun.png` | 팬덤 향수 자극 포인트 · 리메이크/리마스터 구분 확인 |",
+    )
 
     valorant_row = "| **발로란트** (*Valorant* 단편·콘텐츠) | **공식 확정 (12.10 신규 반영)** | 신규 시네마틱 단편 및 시즌 콘텐츠 프레젠테이션 | `assets/heroes/valorant.webp` | 글로벌 확정작(`#30`)에 포함 · 단편 공개 타이밍에 맞춰 소개 |"
     ironman_anchor = "| **EA 마블 아이언맨 프로젝트** |"
@@ -337,16 +349,16 @@ def apply_26_to_34_migration(text: str) -> str:
 def sync_breaking_updates_block(text: str, updates: list[object]) -> str:
     """Insert, update, or remove the managed breaking_updates block in TGA-2026-v2-대본.md."""
     pattern = re.compile(
-        rf"\n?{re.escape(UPDATES_START)}.*?{re.escape(UPDATES_END)}\n?",
+        rf"\n*{re.escape(UPDATES_START)}.*?{re.escape(UPDATES_END)}\n*",
         flags=re.S,
     )
-    text = pattern.sub("", text)
+    if pattern.search(text):
+        text = pattern.sub("\n\n", text)
 
     if not updates:
         return text
 
     lines = [
-        "",
         UPDATES_START,
         "## [당일 속보 · 6AM 신속 업데이트 반영분]",
         "",
@@ -362,13 +374,13 @@ def sync_breaking_updates_block(text: str, updates: list[object]) -> str:
             lines.append(f"- **[{status}]** {title}{suffix}{detail}")
         else:
             lines.append(f"- **[속보]** {item}")
-    lines.extend(["", UPDATES_END, ""])
+    lines.extend(["", UPDATES_END])
     block = "\n".join(lines)
 
     anchor = "## ═══ PART 1 ═══"
     if anchor in text:
-        return text.replace(anchor, f"{block}\n{anchor}", 1)
-    return text.rstrip() + "\n" + block
+        return text.replace(anchor, f"{block}\n\n{anchor}", 1)
+    return text.rstrip() + "\n\n" + block + "\n"
 
 
 def validate_alignment(text: str, deck_data: dict) -> list[str]:

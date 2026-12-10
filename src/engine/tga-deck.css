@@ -65,6 +65,8 @@ body {
   font-family: var(--font-body);
   font-weight: 500;
   font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -224,9 +226,10 @@ body {
   font-family: var(--font-display);
   font-size: 48px;
   font-weight: 800;
-  line-height: 1.12;
+  line-height: 1.14;
   letter-spacing: -0.025em;
   color: var(--text-1);
+  word-break: keep-all;
 }
 
 .tga-h2-sub {
@@ -325,6 +328,46 @@ body {
   font-weight: 700;
   line-height: 1.2;
   white-space: nowrap;
+  max-width: none;
+  flex-shrink: 0;
+}
+
+.tga-cat-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  max-width: none;
+  flex-shrink: 0;
+  background: rgba(244, 239, 230, 0.08);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+}
+
+.tga-badge.on-art {
+  background: rgba(6, 11, 15, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #f4efe6;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+}
+
+.tga-badge.on-art.cyan {
+  border-color: var(--cyan-border);
+  color: var(--cyan);
+}
+
+.tga-badge.on-art.gold {
+  border-color: var(--gold-border);
+  color: var(--gold-bright);
+}
+
+.tga-badge.on-art.amber {
+  border-color: var(--amber-border);
+  color: #ffc182;
 }
 
 .tga-badge.gold { background: var(--gold-soft); color: var(--gold-bright); border: 1px solid var(--gold-border); }
@@ -657,8 +700,9 @@ body {
 
 .cast-strip {
   display: grid;
-  grid-template-columns: repeat(8, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 16px;
   flex: 1;
   min-height: 0;
 }
@@ -667,30 +711,36 @@ body {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 16px;
-  overflow: hidden;
+  padding: 14px 18px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
   min-height: 0;
+  overflow: hidden;
 }
 
 .cast-photo {
-  flex: 1;
-  min-height: 0;
+  width: 150px;
+  height: 150px;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
   overflow: hidden;
   background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
 }
 
 .cast-info {
-  padding: 12px 12px 14px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  flex-shrink: 0;
+  gap: 8px;
+  min-width: 0;
 }
 
 .cast-name {
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 26px;
   font-weight: 800;
   color: var(--text-1);
   line-height: 1.18;
@@ -700,7 +750,7 @@ body {
   font-size: 20px;
   font-weight: 700;
   color: var(--gold-bright);
-  line-height: 1.2;
+  line-height: 1.24;
 }
 
 /* ============================================================
@@ -978,14 +1028,14 @@ body {
 
 .dossier-title-kr {
   font-family: var(--font-display);
-  font-size: 42px;
+  font-size: 46px;
   font-weight: 800;
   line-height: 1.12;
   color: var(--text-1);
 }
 
 .dossier-title-en {
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 700;
   color: var(--text-3);
   margin-top: 4px;
@@ -994,15 +1044,15 @@ body {
 .nom-chip-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 9px;
 }
 
 .nom-chip {
-  padding: 6px 14px;
+  padding: 7px 15px;
   border-radius: 999px;
   background: var(--bg-surface);
   border: 1px solid var(--border);
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 700;
   color: var(--text-2);
 }
@@ -1017,16 +1067,16 @@ body {
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 12px 18px;
+  padding: 14px 20px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
 }
 
 .sentiment-bar-labels {
   display: flex;
   justify-content: space-between;
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 700;
 }
 
@@ -1041,7 +1091,7 @@ body {
 .sent-cols {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 18px;
   flex: 1;
   min-height: 0;
 }
@@ -1050,11 +1100,22 @@ body {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 16px;
-  padding: 18px 20px;
+  padding: 22px 24px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
   min-height: 0;
+}
+
+.sent-box .tga-list {
+  flex: 1;
+  justify-content: space-around;
+  gap: 14px;
+}
+
+.sent-box .tga-list li {
+  font-size: 22px;
+  line-height: 1.44;
 }
 
 .sent-box.praise { border-color: var(--emerald-border); }
@@ -1174,27 +1235,30 @@ body {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 18px;
-  overflow: hidden;
+  padding: 16px;
   display: flex;
   flex-direction: column;
+  gap: 14px;
   min-height: 0;
 }
 
 .perf-card.lead {
   border-color: var(--gold-border);
-  background: linear-gradient(180deg, rgba(214, 177, 104, 0.10) 0%, var(--bg-card) 100%);
+  background: linear-gradient(180deg, rgba(214, 177, 104, 0.12) 0%, var(--bg-card) 100%);
 }
 
 .perf-photo-box {
   position: relative;
-  height: 410px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
   overflow: hidden;
   background: var(--bg-surface);
+  border: 1px solid var(--border);
   flex-shrink: 0;
 }
 
 .perf-body {
-  padding: 18px 20px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1217,17 +1281,22 @@ body {
   line-height: 1.25;
 }
 
-.perf-note {
+.perf-note-box {
+  margin-top: auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
   font-size: 20px;
   color: var(--text-2);
-  line-height: 1.35;
-  margin-top: auto;
+  line-height: 1.4;
 }
 
 /* Slide #20: Multiplayer + 5 Creators */
 .creator-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
   gap: 14px;
   flex: 1;
   min-height: 0;
@@ -1237,24 +1306,36 @@ body {
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: 16px;
-  overflow: hidden;
+  padding: 14px 16px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
   min-height: 0;
+  overflow: hidden;
+}
+
+.creator-card.hero-span {
+  grid-column: 1 / -1;
+  border-color: var(--gold-border);
+  background: linear-gradient(90deg, rgba(214, 177, 104, 0.10) 0%, var(--bg-surface) 100%);
 }
 
 .creator-photo {
-  flex: 1;
-  min-height: 0;
+  width: 150px;
+  height: 150px;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
   overflow: hidden;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
 }
 
 .creator-meta {
-  padding: 12px 14px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  flex-shrink: 0;
+  gap: 8px;
+  min-width: 0;
 }
 
 /* Slide #21: Esports 3-way */
@@ -1262,21 +1343,26 @@ body {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 18px;
-  overflow: hidden;
+  padding: 14px;
   display: flex;
   flex-direction: column;
+  gap: 12px;
   min-height: 0;
 }
 
 .esports-player-card.kr-focus {
   border-color: var(--gold-border);
+  background: linear-gradient(180deg, rgba(214, 177, 104, 0.09) 0%, var(--bg-card) 100%);
 }
 
 .esports-photo {
   position: relative;
-  height: 295px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
   overflow: hidden;
   background: var(--bg-surface);
+  flex-shrink: 0;
 }
 
 .esports-team-logo {
@@ -1408,20 +1494,20 @@ body {
 }
 
 .axis-card {
-  background: rgba(17, 27, 34, 0.90);
+  background: rgba(17, 27, 34, 0.92);
   border: 1px solid var(--border-strong);
   border-radius: 20px;
-  padding: 28px 26px;
+  padding: 30px 28px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 16px;
+  gap: 18px;
   backdrop-filter: blur(12px);
 }
 
 .axis-num {
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 800;
   color: var(--gold);
   letter-spacing: 0.08em;
@@ -1429,16 +1515,27 @@ body {
 
 .axis-title {
   font-family: var(--font-display);
-  font-size: 34px;
+  font-size: 38px;
   font-weight: 800;
-  line-height: 1.2;
+  line-height: 1.22;
   color: var(--text-1);
 }
 
 .axis-desc {
-  font-size: 22px;
-  line-height: 1.42;
+  font-size: 23px;
+  line-height: 1.48;
   color: var(--text-2);
+}
+
+.axis-pair {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--gold-bright);
+  line-height: 1.35;
 }
 
 /* ============================================================

@@ -1,13 +1,11 @@
 {
-  "fetched_at": "2026-12-10T13:57:34Z",
+  "fetched_at": "2026-12-10T14:05:47Z",
   "query": "The Game Awards 2026",
   "channel_status": {
     "youtube": {
-      "status": "OK",
-      "ok": true,
-      "count": 5,
-      "backend": "yt-dlp",
-      "error": null
+      "status": "TIMEOUT",
+      "ok": false,
+      "error": "Subprocess exceeded 24s"
     },
     "reddit": {
       "status": "OK",
@@ -30,51 +28,11 @@
     }
   },
   "diff_summary": {
-    "new_count": 5,
+    "new_count": 0,
     "updated_count": 0,
     "unchanged_count": 10
   },
   "items": [
-    {
-      "channel": "youtube",
-      "title": "Hype Trailer: The Game Awards 2026",
-      "url": "https://www.youtube.com/watch?v=qiQQC3mxq_E",
-      "author": "thegameawards",
-      "published_at": null,
-      "snippet": "Celebrate the nominees for The Game Awards 2026 with Geoff Keighley's hype trailer for Thursday's live broadcast."
-    },
-    {
-      "channel": "youtube",
-      "title": "HUGE The Game Awards 2026 NEW LEAKS and RUMORS!",
-      "url": "https://www.youtube.com/watch?v=a4NTFmkRROM",
-      "author": "GameCross",
-      "published_at": null,
-      "snippet": "Sources- Persona 6 Game Awards Update ..."
-    },
-    {
-      "channel": "youtube",
-      "title": "Charlie Places His Votes For The 2026 Game Awards | MoistCr1TiKaL",
-      "url": "https://www.youtube.com/watch?v=HCdp6gFhplE",
-      "author": "Moist Charlie Clips",
-      "published_at": null,
-      "snippet": "The game awards has been decided [Streamed 12/9/26] You can now watch on Spotify!"
-    },
-    {
-      "channel": "youtube",
-      "title": "The Game Awards 2026 - Big New Leaks & Confirmations... (The Game Awards 2026 Leaks)",
-      "url": "https://www.youtube.com/watch?v=yIT8rTemKFM",
-      "author": "JorRaptor Second Channel",
-      "published_at": null,
-      "snippet": "The Game Awards 2026 leaks & more Subscribe for more gaming news & reactions: https://bit.ly/SubscribeRaptorReact Channel ..."
-    },
-    {
-      "channel": "youtube",
-      "title": "Injustice 3 Leaked Ahead of The Game Awards 2026 - IGN Daily Fix",
-      "url": "https://www.youtube.com/watch?v=kYFBa-nxFUk",
-      "author": "IGN",
-      "published_at": null,
-      "snippet": "In today's Daily Fix: Yet another title has leaked ahead of a possible reveal at The Game Awards 2026. Injustice 3, which has been ..."
-    },
     {
       "channel": "reddit",
       "title": "My Predictions For Major Catagories : r/TheGameAwards",

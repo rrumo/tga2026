@@ -135,7 +135,7 @@ def render_opening(slide: dict[str, Any], res: AssetResolver, updates: list[Any]
         <div style="display:flex; flex-direction:column; gap:12px;">
           <div style="display:flex; gap:12px; flex-wrap:wrap;">
             <span class="tga-badge gold">GOTY 6작품 심층 분석</span>
-            <span class="tga-badge cyan">정규 30개 + PV 결선</span>
+            <span class="tga-badge cyan">부문별 판세 · 이스포츠</span>
             <span class="tga-badge emerald">월드 프리미어 루머 검증</span>
           </div>
           {breaking}
@@ -209,11 +209,16 @@ def render_leaderboard_issues(slide: dict[str, Any], res: AssetResolver, total: 
 
     issues_html = []
     for iss in d["issues"]:
+        if iss.get("bullets"):
+            pts = "".join(f"<li>{rich(b)}</li>" for b in iss["bullets"])
+            body_html = f'<ul class="tga-list" style="gap:8px;">{pts}</ul>'
+        else:
+            body_html = f'<p style="font-size:22px; line-height:1.42; color:var(--text-2);">{esc(iss["summary"])}</p>'
         issues_html.append(f"""
-        <div class="issue-card">
+        <div class="issue-card" style="justify-content:space-between;">
           <div><span class="tga-badge gold">{esc(iss['tag'])}</span></div>
-          <h3 class="tga-card-title">{esc(iss['title'])}</h3>
-          <p style="font-size:21px; line-height:1.38; color:var(--text-2);">{esc(iss['summary'])}</p>
+          <h3 class="tga-card-title" style="font-size:30px;">{esc(iss['title'])}</h3>
+          {body_html}
         </div>""")
 
     return f"""
@@ -366,9 +371,9 @@ def render_three_col_visual(slide: dict[str, Any], res: AssetResolver, total: in
 
         cols.append(f"""
         <div class="{cls}">
-          <div style="display:flex; justify-content:space-between; align-items:baseline; gap:8px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
             <h3 class="tga-card-title">{esc(col['title'])}</h3>
-            <span class="tga-badge slate">{esc(col['en'][:14])}</span>
+            <span class="tga-cat-pill">{esc(col['en'])}</span>
           </div>
           {banner_html}
           <ul class="tga-nominees">{render_nominee_lis(col['items'])}</ul>
@@ -433,16 +438,17 @@ def render_performance_5(slide: dict[str, Any], res: AssetResolver, total: int) 
         <div class="{cls}">
           <div class="perf-photo-box">
             <img class="tga-portrait-img" src="{esc(res.portrait(n['portrait']))}" alt="{esc(n['actor'])}"/>
-            <div style="position:absolute; inset:0; background:linear-gradient(180deg,transparent 55%,rgba(6,11,15,0.82) 100%);"></div>
-            <div style="position:absolute; left:14px; bottom:14px;">
-              <span class="tga-badge {esc(n['tone'])}">{esc(n['badge'])}</span>
+            <div style="position:absolute; inset:0; background:linear-gradient(180deg,transparent 55%,rgba(6,11,15,0.84) 100%);"></div>
+            <div style="position:absolute; left:12px; bottom:12px;">
+              <span class="tga-badge on-art {esc(n['tone'])}">{esc(n['badge'])}</span>
             </div>
             {logo_corner}
           </div>
           <div class="perf-body">
             <div class="perf-actor">{esc(n['actor'])}</div>
             <div class="perf-role">{esc(n['role'])}</div>
-            <div class="perf-note">{esc(n['note'])}</div>
+            <div><span class="tga-badge slate">{esc(n.get('game', ''))}</span></div>
+            <div class="perf-note-box">{esc(n['note'])}</div>
           </div>
         </div>""")
 
@@ -500,16 +506,18 @@ def render_multi_creators(slide: dict[str, Any], res: AssetResolver, total: int)
         </div>""")
 
     cr_cards = []
-    for c in cr["items"]:
+    for idx, c in enumerate(cr["items"]):
+        span_cls = " hero-span" if idx == 0 else ""
+        photo_size = "width:168px; height:168px;" if idx == 0 else "width:144px; height:144px;"
         cr_cards.append(f"""
-        <div class="creator-card">
-          <div class="creator-photo">
+        <div class="creator-card{span_cls}">
+          <div class="creator-photo" style="{photo_size}">
             <img class="tga-portrait-img" src="{esc(res.portrait(c['portrait']))}" alt="{esc(c['name'])}"/>
           </div>
           <div class="creator-meta">
-            <div style="font-family:var(--font-display); font-size:22px; font-weight:800; color:var(--text-1);">{esc(c['name'])}</div>
-            <div><span class="tga-badge gold" style="padding:3px 9px;">{esc(c['badge'])}</span></div>
-            <div style="font-size:20px; color:var(--text-2); line-height:1.3; margin-top:4px;">{esc(c['note'])}</div>
+            <div style="font-family:var(--font-display); font-size:24px; font-weight:800; color:var(--text-1);">{esc(c['name'])}</div>
+            <div><span class="tga-badge gold" style="padding:4px 10px;">{esc(c['badge'])}</span></div>
+            <div style="font-size:20px; color:var(--text-2); line-height:1.35;">{esc(c['note'])}</div>
           </div>
         </div>""")
 
@@ -559,10 +567,10 @@ def render_esports_focus(slide: dict[str, Any], res: AssetResolver, total: int) 
             </div>
             {team_logo_html}
           </div>
-          <div style="padding:16px 18px; display:flex; flex-direction:column; gap:6px; flex:1;">
+          <div style="padding:6px 4px 2px; display:flex; flex-direction:column; gap:8px; flex:1;">
             <div style="font-family:var(--font-display); font-size:28px; font-weight:800; color:var(--text-1);">{esc(pl['name'])}</div>
-            <div style="font-size:20px; font-weight:700; color:var(--gold-bright);">{esc(pl['team'])}</div>
-            <div style="font-size:20px; color:var(--text-2); margin-top:auto;">{esc(pl['note'])}</div>
+            <div style="font-size:21px; font-weight:700; color:var(--gold-bright);">{esc(pl['team'])}</div>
+            <div style="font-size:21px; color:var(--text-2); line-height:1.38; margin-top:auto; background:var(--bg-surface); border:1px solid var(--border); border-radius:12px; padding:12px 14px;">{esc(pl['note'])}</div>
           </div>
         </div>""")
 
@@ -678,30 +686,30 @@ def render_rumor_map(slide: dict[str, Any], res: AssetResolver, total: int) -> s
         c = tier_colors[nd["tier"]]
         tx = nd["x"] - 16 if nd["align"] == "end" else nd["x"] + 16
         svg_nodes.append(
-            f'<circle cx="{nd["x"]}" cy="{nd["y"]}" r="9" fill="{c}"/>'
+            f'<circle cx="{nd["x"]}" cy="{nd["y"]}" r="8" fill="{c}"/>'
             f'<text x="{tx}" y="{nd["y"] + 6}" text-anchor="{nd["align"]}" '
-            f'font-family="SUIT, sans-serif" font-size="19" font-weight="700" fill="#f4efe6" '
+            f'font-family="SUIT, sans-serif" font-size="18" font-weight="700" fill="#f4efe6" '
             f'style="paint-order:stroke; stroke:#0b1217; stroke-width:6px; stroke-linejoin:round;">'
             f'{esc(nd["label"])}</text>'
         )
 
     svg_chart = f"""
-    <svg viewBox="0 0 1060 560" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="루머 공신력 맵">
-      <rect x="108" y="18" width="932" height="150" rx="12" fill="rgba(69,196,134,0.10)" stroke="rgba(69,196,134,0.35)"/>
-      <rect x="108" y="180" width="932" height="145" rx="12" fill="rgba(214,177,104,0.10)" stroke="rgba(214,177,104,0.35)"/>
-      <rect x="108" y="337" width="932" height="102" rx="12" fill="rgba(232,148,68,0.10)" stroke="rgba(232,148,68,0.35)"/>
-      <rect x="108" y="451" width="932" height="72" rx="12" fill="rgba(226,74,66,0.12)" stroke="rgba(226,74,66,0.38)"/>
+    <svg viewBox="0 0 1060 570" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="루머 공신력 맵">
+      <rect x="110" y="14" width="930" height="192" rx="12" fill="rgba(69,196,134,0.10)" stroke="rgba(69,196,134,0.35)"/>
+      <rect x="110" y="216" width="930" height="122" rx="12" fill="rgba(214,177,104,0.10)" stroke="rgba(214,177,104,0.35)"/>
+      <rect x="110" y="348" width="930" height="96" rx="12" fill="rgba(232,148,68,0.10)" stroke="rgba(232,148,68,0.35)"/>
+      <rect x="110" y="454" width="930" height="66" rx="12" fill="rgba(226,74,66,0.12)" stroke="rgba(226,74,66,0.38)"/>
       <g font-family="Paperlogy, SUIT, sans-serif" font-size="19" font-weight="800">
-        <text x="12" y="96" fill="#45c486">TIER S</text>
-        <text x="12" y="256" fill="#d6b168">TIER A</text>
-        <text x="12" y="394" fill="#e89444">TIER B/C</text>
+        <text x="12" y="114" fill="#45c486">TIER S</text>
+        <text x="12" y="282" fill="#d6b168">TIER A</text>
+        <text x="12" y="402" fill="#e89444">TIER B/C</text>
         <text x="12" y="494" fill="#e24a42">TIER D</text>
       </g>
       <g font-family="SUIT, sans-serif" font-size="18" font-weight="700" fill="#99a6b2">
-        <text x="120" y="550">11월 하순</text>
-        <text x="340" y="550">12.03~05 케일리 티저</text>
-        <text x="610" y="550">12.06~08 EIDR·백엔드</text>
-        <text x="865" y="550" fill="#ffb3ae">12.09~10 개막 직전</text>
+        <text x="122" y="554">11월 하순</text>
+        <text x="330" y="554">12.03~05 케일리 티저</text>
+        <text x="605" y="554">12.06~08 EIDR·백엔드</text>
+        <text x="860" y="554" fill="#ffb3ae">12.09~10 개막 직전</text>
       </g>
       {''.join(svg_nodes)}
     </svg>"""
@@ -826,7 +834,7 @@ def render_global_confirmed_5(slide: dict[str, Any], res: AssetResolver, total: 
             <img class="hero-img" src="{esc(res.hero(it['hero']))}" alt="{esc(it['title'])}"/>
             <div class="rumor-hero-scrim"></div>
             <div style="position:absolute; left:16px; top:14px;">
-              <span class="tga-badge cyan">{esc(it['badge'])}</span>
+              <span class="tga-badge on-art cyan">{esc(it['badge'])}</span>
             </div>
             <div class="rumor-hero-overlay">
               <div>
@@ -865,7 +873,7 @@ def render_rumor_quad(slide: dict[str, Any], res: AssetResolver, total: int) -> 
             <img src="{esc(res.hero(c['hero']))}" alt="{esc(c['title'])}"/>
             <div style="position:absolute; inset:0; background:linear-gradient(90deg,transparent 65%,rgba(17,27,34,0.95) 100%);"></div>
             <div style="position:absolute; left:14px; top:14px;">
-              <span class="tga-badge {tone}">{esc(c['tier'])}</span>
+              <span class="tga-badge on-art {tone}">{esc(c['tier'])}</span>
             </div>
           </div>
           <div class="quad-info">
@@ -943,6 +951,7 @@ def render_closing(slide: dict[str, Any], res: AssetResolver, total: int) -> str
     d = slide["data"]
     axes_html = []
     for ax in d["axes"]:
+        pair_html = f'<div class="axis-pair">{esc(ax["pair"])}</div>' if ax.get("pair") else ""
         axes_html.append(f"""
         <div class="axis-card">
           <div>
@@ -950,6 +959,7 @@ def render_closing(slide: dict[str, Any], res: AssetResolver, total: int) -> str
             <h3 class="axis-title" style="margin-top:12px;">{esc(ax['title'])}</h3>
           </div>
           <p class="axis-desc">{esc(ax['desc'])}</p>
+          {pair_html}
         </div>""")
 
     return f"""

@@ -14,8 +14,8 @@
       "title": "THE GAME AWARDS 2026",
       "layout": "opening",
       "data": {
-        "kicker": "2026 올해의 게임 · 31개 부문 · 월드 프리미어",
-        "sub": "2026.12.11 (금) · 09:30 프리쇼 · 10:00 본방송 KST",
+        "kicker": "2026 더 게임 어워드: GOTY · 월드 프리미어",
+        "sub": "2026.12.11 (금)",
         "goty_mosaic": [
           { "title": "그랜드 테프트 오토 VI", "count": "9개 부문", "hero": "gta6_clean" },
           { "title": "바이오하자드 레퀴엠", "count": "7개 부문", "hero": "re_requiem" },
@@ -80,17 +80,26 @@
           {
             "tag": "ISSUE 01 · 11.17 지명 → 11.19 출시 → 11.20 마감",
             "title": "GTA VI 마감 전날 턱걸이 진입 논란",
-            "summary": "정식 출시 전 사전 빌드만으로 8개 부문 선지명됨 · 최근성 편향 및 2월 개최론 재점화함"
+            "bullets": [
+              "정식 출시 이틀 전 리뷰어 사전 빌드만으로 <strong>최다 8개 부문 선지명됨</strong>",
+              "연말 최근성 편향(Recency Bias) 비판 속 <strong>시상식 2월 개최론 재점화함</strong>"
+            ]
           },
           {
             "tag": "ISSUE 02 · 1998년 원작 전면 재구축",
             "title": "시간의 오카리나 리메이크 GOTY 자격 논쟁",
-            "summary": "28년 전 원형을 Switch 2로 재구축함 · 리메이크 본상 vs 별도 부문 분리 논쟁 격화함"
+            "bullets": [
+              "28년 전 원형을 Switch 2로 전면 재구축해 <strong>메타 96 · 500만+ 돌파함</strong>",
+              "신규 창작 vs 고전 복원 경계 논란으로 <strong>레딧 스레드 연쇄 잠금 발생함</strong>"
+            ]
           },
           {
             "tag": "ISSUE 03 · 국내 게임대상 8관왕 · GJA PC GOTY",
             "title": "붉은사막 본상 스넙(Snub) 논란",
-            "summary": "주요 본상·액션 전부 탈락 후 커뮤니티 지원 1개에 그침 · 팰월드 Bucky 공개 비판함"
+            "bullets": [
+              "주요 본상·액션 전부 탈락 후 <strong>커뮤니티 지원 1개 부문만 지명됨</strong>",
+              "&lt;팰월드&gt; Bucky가 \"끔찍한 유감\" 공개 비판해 <strong>서구 편향 논쟁 점화함</strong>"
+            ]
           }
         ]
       },
@@ -131,14 +140,16 @@
         "praise_label": "호평 91% · 시뮬레이션 극한·루시아 서사",
         "debate_label": "견제 9% · 독식 피로감",
         "praise": [
-          "1998년 <오카리나> 이후 28년 만에 MC·OC 99점 타이 기록함",
-          "루시아 카미노스·제이슨 범죄 멜로로 하우저 이후 새 시대 입증함",
-          "후보 발표 당일(11.17) 배우 매니 L. 페레즈 실명 최초 공개 화제 독점함"
+          "1998년 <오카리나> 이후 <strong>28년 만에 MC·OC 99점 타이</strong> 기록함",
+          "루시아·제이슨 범죄 멜로로 <strong>댄 하우저 이후 새 시대</strong> 입증함",
+          "레오니다 주 군중·물리 시뮬레이션이 <strong>현세대 콘솔 한계 돌파함</strong>",
+          "후보 발표 당일(11.17) <strong>배우 매니 L. 페레즈</strong> 실명 최초 공개함"
         ],
         "debate": [
-          "레딧 대표 밈: \"나머지 5작품은 사실상 2등 결정전\"임",
-          "11.20 마감 하루 전 출시로 최근성 편향 비판 제기됨",
-          "거대 자본 독주에 따른 언더독(레메디·젠지 등) 견제 표심 존재함"
+          "레딧 대표 밈: <strong>\"나머지 5작품은 사실상 2등 결정전\"</strong>임",
+          "11.20 마감 하루 전 출시로 <strong>최근성 편향 비판</strong> 제기됨",
+          "초대형 자본 독식에 따른 <strong>언더독 견제 표심</strong> 분산 변수 존재함",
+          "12.09 보도된 <strong>GTA 온라인 2027 여름 이후 설</strong> 로드맵 요구 높음"
         ],
         "verdict": "28년 만에 99점을 재현한 록스타의 새 시대",
         "verdict_tag": "압도적 1강"
@@ -178,14 +189,16 @@
         "praise_label": "호평 86% · 1인칭 공포×3인칭 액션 통합",
         "debate_label": "한계 14% · 2월 조기 출시",
         "praise": [
-          "신규 분석관 그레이스와 베테랑 레온 더블 시점 구조 완성함",
-          "RE7 폐소공포(1인칭)와 RE4 액션(3인칭)을 한 작품에 꿰매어 붙임",
-          "안젤라 산탈바노의 미세한 공포 호흡 연기로 연기상 강력 대항마임"
+          "신규 분석관 <strong>그레이스</strong>와 베테랑 <strong>레온</strong> 더블 시점 구조 완성함",
+          "RE7 폐소공포(1인칭)와 RE4 액션(3인칭)을 <strong>한 작품에 통합함</strong>",
+          "<strong>안젤라 산탈바노</strong>의 공포 호흡 연기로 연기상 강력 대항마임",
+          "2월 출시작임에도 <strong>Players' Voice 최종 5인</strong>까지 생존함"
         ],
         "debate": [
-          "2월 27일 연초 발매작이라 11월 대작 대비 최근성 화제성 불리함",
-          "후반부 레온 파트 액션 비중 급증에 따른 공포 템포 호불호 존재함",
-          "TGA 역대 본상에서 순수 호러 장르의 GOTY 수상 전례 부재함"
+          "2월 27일 연초 발매작이라 11월 대작 대비 <strong>화제성 거리감</strong> 불리함",
+          "후반부 레온 파트 액션 급증에 따른 <strong>공포 템포 호불호</strong> 존재함",
+          "TGA 역대 본상에서 <strong>순수 호러 장르의 GOTY 수상</strong> 전례 부재함",
+          "차기작 <베로니카>가 본작 피드백 반영 위해 <strong>2027 하반기 조정됨</strong>"
         ],
         "verdict": "캡콤 공포·액션 10년사를 매듭짓는 진혼곡",
         "verdict_tag": "오디오·연기 강세"
@@ -224,14 +237,16 @@
         "praise_label": "비평 지지 85% · 4대 크래프트 부문 석권",
         "debate_label": "대중 호불호 15% · 난해함",
         "praise": [
-          "안나푸르나 공동 배급으로 샘 레이크식 뉴 위어드 미학 극대화함",
-          "감독·내러티브·아트·오디오 4대 핵심 크래프트 부문 동시 석권함",
-          "대중 90점보다 비평가의 열렬한 84점이 시상식에서 강한 힘 발휘함"
+          "안나푸르나 공동 배급으로 <strong>샘 레이크식 뉴 위어드 미학</strong> 심화함",
+          "감독·내러티브·아트·오디오 <strong>4대 크래프트 부문 동시 석권함</strong>",
+          "FBC 외부 변칙 공간과 실사 연출의 <strong>초현실 음향·건축미</strong> 독보적임",
+          "대중 90점보다 비평가의 열렬한 84점이 <strong>시상식 강점 발휘함</strong>"
         ],
         "debate": [
-          "GOTY 6작품 중 최저 평점(84)으로 <붉은사막> 팬덤과 자격 논쟁 빚음",
-          "레딧 자조 밈: \"언제나 신부 들러리(Always the bridesmaid)\"임",
-          "2019 <세키로>·2023 <BG3>에 이어 <GTA VI>와 대진 운 겹침"
+          "GOTY 6작품 중 최저 평점(84)으로 <strong><붉은사막> 팬덤과 논쟁</strong> 빚음",
+          "레딧 자조 밈: <strong>\"언제나 신부 들러리(Always the bridesmaid)\"</strong>임",
+          "2019 <세키로>·2023 <BG3>에 이어 <strong><GTA VI>와 대진 운</strong> 겹침",
+          "전작·<앨런 웨이크> 미경험 신규 유저에게 <strong>서사 진입장벽 높음</strong>"
         ],
         "verdict": "무너지는 현실을 교향곡으로 조율한 작가주의",
         "verdict_tag": "아트·연출 복병"
@@ -269,14 +284,16 @@
         "praise_label": "액션 호평 90% · 홍콩 무협 패링·잔상",
         "debate_label": "아쉬움 10% · 서사 평이함",
         "praise": [
-          "소울라이크 탈피해 홍콩 무협 영화식 초고속 연격·패링 합 구현함",
-          "서구 액션 팬덤에서 \"닌자 가이덴의 재림\"이라 극찬받음",
-          "2023 TGA 첫 예고 무대에 본상 후보 귀환 · 견자단 시상 등판 성사됨"
+          "소울라이크 탈피해 <strong>홍콩 무협 영화식 초고속 패링 합</strong> 구현함",
+          "서구 액션 팬덤에서 <strong>\"닌자 가이덴의 재림\"</strong>이라 극찬받음",
+          "2023 TGA 예고 무대에 3년 만에 귀환 · <strong>견자단 시상 등판</strong> 성사됨",
+          "출시 첫날부터 완성도 높은 <strong>한국어 번역·UI</strong>로 국내 민심 견고함"
         ],
         "debate": [
-          "내러티브 부문 미진입 · 복수극 서사 자체는 전형적 무협 문법임",
-          "2024 <검은 신화: 오공>과 달리 Players' Voice 결선 진출 실패함",
-          "최우수 액션 부문에서 하우스마크 <Saros> 코어 팬덤과 치열 경합함"
+          "내러티브 부문 미진입 · 복수극 서사는 <strong>전형적 무협 문법</strong>에 머묾",
+          "2024 <검은 신화: 오공>과 달리 <strong>Players' Voice 결선 탈락함</strong>",
+          "최우수 액션 부문에서 하우스마크 <strong><Saros>와 치열 경합함</strong>",
+          "\"록스타 자연재해만 없었으면 개인 GOTY\"라는 아쉬움 공존함"
         ],
         "verdict": "찰나의 검술 합을 프레임으로 조각한 디지털 무협",
         "verdict_tag": "액션 본상 유력"
@@ -314,14 +331,16 @@
         "praise_label": "완성도 찬사 74% · 28년 만의 현대화 정석",
         "debate_label": "자격 논쟁 26% · 리메이크 전쟁",
         "praise": [
-          "독립 점프·자유 카메라 및 Switch 2 본체 마이크 오카리나 연주 도입함",
-          "1998 원작(99점)과 2026 <GTA VI>(99점)가 한 무대 조우함",
-          "콘도 코지 총감수 풀 오케스트라 사운드트랙으로 음악상 강력 후보임"
+          "독립 점프·자유 카메라 도입으로 <strong>1998년 고전 완벽 현대화함</strong>",
+          "<strong>Switch 2 본체 마이크</strong>에 직접 불어 연주하는 오카리나 호평받음",
+          "1998 원작(99점)과 2026 <GTA VI>(99점)가 <strong>한 무대 조우함</strong>",
+          "콘도 코지 총감수 풀 오케스트라 사운드트랙으로 <strong>음악상 유력함</strong>"
         ],
         "debate": [
-          "GTA vs 닌텐도 팬덤 충돌로 레딧 스레드 잠금·역별점 테러 발생함",
-          "풀 보이스 도입으로 세이브 파일 이름 커스텀·마스터 모드 삭제 아쉬움",
-          "감독상 후보 제외로 실제 GOTY 역전 확률은 낮다는 분석 우세함"
+          "GTA vs 닌텐도 팬덤 충돌로 <strong>레딧 스레드 잠금·역별점 테러</strong> 발생함",
+          "풀 보이스 도입으로 <strong>세이브 이름 커스텀 삭제</strong>돼 원작 팬 아쉬움",
+          "런칭 시점 <strong>마스터 모드 부재</strong> 및 친절해진 동선 아쉬움 남김",
+          "감독상 후보 제외로 실제 <strong>GOTY 역전 확률 낮음</strong>이 중론임"
         ],
         "verdict": "하이랄은 완벽히 복원했으나 첫 발견의 무지는 1998년에 남음",
         "verdict_tag": "음악상 강력 후보"
@@ -358,14 +377,16 @@
         "praise_label": "반전 지지 84% · 첩보 샌드박스×청년 본드",
         "debate_label": "회의론 16% · 6위 슬롯 비교",
         "praise": [
-          "\"히트맨 스킨\" 냉소를 시계태엽 샌드박스 잠입·추격전으로 뒤집음",
-          "할리우드가 차기 본드를 못 정한 사이 패트릭 깁슨이 청년 본드 완성함",
-          "<골든아이 007> 이후 약 30년 만에 007 게임이 본상 GOTY 입성함"
+          "\"히트맨 스킨\" 냉소를 <strong>시계태엽 샌드박스 잠입·추격전</strong>으로 뒤집음",
+          "할리우드가 차기 본드 공석인 사이 <strong>패트릭 깁슨</strong>이 청년 본드 완성함",
+          "<골든아이 007> 이후 약 30년 만에 <strong>007 게임이 GOTY 입성함</strong>",
+          "레딧 컬트 밈: <strong>\"GTA VI엔 본드가 없고 IOI가 만들지도 않았지\"</strong>"
         ],
         "debate": [
-          "5월 출시작으로 하반기 대작 속 6위권 막차 진입 자체가 이변임",
-          "<프래그마타>·<붉은사막>·<울버린> 팬들과 6번째 슬롯 비교 집중됨",
-          "감독상·아트·오디오 기술 부문 누락으로 서사·연기 축만 승부함"
+          "5월 출시작으로 하반기 대작 속 <strong>6위권 막차 진입 자체가 이변임</strong>",
+          "<프래그마타>·<붉은사막>·<울버린> 팬들과 <strong>6번째 슬롯 비교</strong> 집중됨",
+          "감독상·아트·오디오 기술 부문 누락으로 <strong>서사·연기 축만 승부함</strong>",
+          "수상 자체보다 <strong>노미네이션 등극만으로 최대 승리자</strong>라는 평가 다수임"
         ],
         "verdict": "할리우드보다 먼저 찾아낸 가장 매혹적인 청년 제임스 본드",
         "verdict_tag": "서사·연기 호평"
@@ -384,7 +405,7 @@
         "columns": [
           {
             "title": "최우수 게임 디렉션",
-            "en": "BEST GAME DIRECTION",
+            "en": "GAME DIRECTION",
             "hero": "pragmata",
             "logo": "pragmata",
             "featured": true,
@@ -399,7 +420,7 @@
           },
           {
             "title": "최우수 내러티브",
-            "en": "BEST NARRATIVE",
+            "en": "NARRATIVE",
             "hero": "dawnwalker",
             "logo": "control_resonant",
             "featured": false,
@@ -414,9 +435,9 @@
           },
           {
             "title": "최우수 아트 디렉션",
-            "en": "BEST ART DIRECTION",
+            "en": "ART DIRECTION",
             "hero": "mouse_pi",
-            "logo": "pbz",
+            "logo": null,
             "featured": false,
             "items": [
               { "name": "컨트롤: 레조넌트", "badge": "경합", "lead": true },
@@ -472,7 +493,7 @@
           { "title": "에이스 컴뱃 8 · 3부문 지명", "hero": "ace_combat_8", "logo": "ace_combat_8" },
           { "title": "Mixtape · 청춘 사운드트랙", "hero": "mixtape", "logo": null },
           { "title": "바이오하자드 레퀴엠 · 공간 공포음", "hero": "re_requiem", "logo": "re_requiem_kr" },
-          { "title": "젤다 오카리나 · 오케스트라 편곡", "hero": "zelda_oot_kr", "logo": "zelda_oot" }
+          { "title": "젤다 오카리나 · 오케스트라 편곡", "hero": "zelda_oot_kr", "logo": null }
         ]
       },
       "notes": "[슬라이드 #11] 스코어·음악 & 오디오 디자인: 에이스 컴뱃 8의 작곡가 고바야시 케이키 복귀와 GTA VI Justice 라이브, 그리고 번아웃 제작진이 만든 스타워즈: 갈락틱 레이서의 속도감 넘치는 오디오가 핵심 관전 포인트입니다."
@@ -489,27 +510,30 @@
         "nominees": [
           {
             "actor": "매니 L. 페레즈",
-            "role": "루시아 카미노스 · GTA VI",
+            "role": "루시아 카미노스",
+            "game": "GTA VI",
             "portrait": "manny_perez",
             "logo": "gta6",
             "badge": "유력 1순위",
             "tone": "gold",
             "lead": true,
-            "note": "GJA 주연상 선승 · 11.17 실명 공개 화제성 압도함"
+            "note": "GJA 주연상 선승함 · 11.17 실명 공개 화제성 압도함"
           },
           {
             "actor": "안젤라 산탈바노",
-            "role": "그레이스 애쉬크로프트 · 레퀴엠",
+            "role": "그레이스 애쉬크로프트",
+            "game": "바이오하자드 레퀴엠",
             "portrait": "angela_santalbano",
             "logo": "re_requiem_kr",
             "badge": "최대 대항마",
             "tone": "emerald",
             "lead": false,
-            "note": "극한의 공포 호흡 연기로 호러 팬덤 결집함"
+            "note": "극한의 공포 호흡 연기로 호러 팬덤 지지 결집함"
           },
           {
             "actor": "리암 맥킨타이어",
-            "role": "로건 · 마블 울버린",
+            "role": "로건 / 울버린",
+            "game": "마블 울버린",
             "portrait": "liam_mcintyre",
             "logo": "wolverine",
             "badge": "야수성 호평",
@@ -519,23 +543,25 @@
           },
           {
             "actor": "패트릭 깁슨",
-            "role": "제임스 본드 · 007 퍼스트 라이트",
+            "role": "제임스 본드",
+            "game": "007 퍼스트 라이트",
             "portrait": "patrick_gibson",
             "logo": "007_kr",
             "badge": "영국 매체 극찬",
             "tone": "cyan",
             "lead": false,
-            "note": "날 선 청년 본드의 오리진 서사 설득력 있게 빚음"
+            "note": "날 선 청년 본드의 기원 서사 설득력 있게 빚음"
           },
           {
             "actor": "라훌 콜리",
-            "role": "아르준 데브라지 · Saros",
+            "role": "아르준 데브라지",
+            "game": "Saros (Housemarque)",
             "portrait": "rahul_kohli",
             "logo": null,
             "badge": "팬심 다크호스",
             "tone": "slate",
             "lead": false,
-            "note": "플래너건 사단 배우 겸 성골 게이머의 주연 입성임"
+            "note": "플래너건 사단 배우 겸 성골 게이머의 SF 주연 입성임"
           }
         ]
       },
@@ -574,9 +600,9 @@
             "en": "6 NOMINEES · 축소판 GOTY",
             "featured": false,
             "visuals": [
-              { "hero": "gta6_clean", "logo": "gta6", "label": "GTA VI" },
+              { "hero": "gta6_clean", "logo": null, "label": "GTA VI" },
               { "hero": "pragmata", "logo": "pragmata", "label": "프래그마타 (6번째 주자)" },
-              { "hero": "zelda_oot_kr", "logo": "zelda_oot", "label": "오카리나 · 레퀴엠" }
+              { "hero": "zelda_oot_kr", "logo": null, "label": "오카리나 · 레퀴엠" }
             ],
             "items": [
               { "name": "그랜드 테프트 오토 VI", "badge": "유력", "lead": true },
@@ -704,7 +730,7 @@
         "columns": [
           {
             "title": "최우수 인디 게임",
-            "en": "INDEPENDENT GAME",
+            "en": "INDEPENDENT",
             "hero": "big_walk",
             "hero_2": "mina_hollower",
             "logo": null,
@@ -782,10 +808,11 @@
           },
           {
             "title": "접근성 혁신상",
-            "en": "ACCESSIBILITY INNOVATION",
+            "en": "ACCESSIBILITY",
             "hero": "rhythm_heaven",
             "hero_2": "wolverine",
-            "logo": "wolverine",
+            "logo": null,
+            "logo_2": "wolverine",
             "featured": true,
             "items": [
               { "name": "마블 울버린 (Insomniac / SIE)", "badge": "유력", "lead": true },
@@ -798,7 +825,7 @@
           },
           {
             "title": "게임스 포 임팩트",
-            "en": "GAMES FOR IMPACT (6후보)",
+            "en": "GAMES FOR IMPACT",
             "hero": "mixtape",
             "hero_2": "life_is_strange",
             "logo": null,
@@ -828,7 +855,7 @@
         "columns": [
           {
             "title": "★신설 최우수 유저 창작",
-            "en": "BEST USER CREATION (NEW)",
+            "en": "USER CREATION",
             "hero": "create_aeronautics",
             "hero_2": "nopixel",
             "logo": null,
@@ -844,7 +871,7 @@
           },
           {
             "title": "최우수 지속 서비스",
-            "en": "BEST ONGOING GAME",
+            "en": "ONGOING GAME",
             "hero": "arc_raiders",
             "hero_2": "witcher3",
             "logo": null,
@@ -860,7 +887,7 @@
           },
           {
             "title": "최우수 커뮤니티 지원",
-            "en": "BEST COMMUNITY SUPPORT",
+            "en": "COMMUNITY SUPPORT",
             "hero": "crimson_desert",
             "hero_2": "helldivers2",
             "logo": "crimson_desert_kr",
@@ -890,7 +917,7 @@
         "columns": [
           {
             "title": "최우수 모바일 게임",
-            "en": "BEST MOBILE GAME",
+            "en": "MOBILE GAME",
             "hero": "yeonun_kr",
             "hero_2": "endfield",
             "logo": "yeonun_kr",
@@ -907,7 +934,7 @@
           },
           {
             "title": "최우수 게임 원작 각색",
-            "en": "BEST ADAPTATION",
+            "en": "ADAPTATION",
             "hero": "fallout_s2",
             "hero_2": "edgerunners_s2",
             "logo": null,
@@ -923,7 +950,7 @@
           },
           {
             "title": "최고 기대작 (2027+)",
-            "en": "MOST ANTICIPATED GAME",
+            "en": "MOST ANTICIPATED",
             "hero": "witcher4_kr",
             "hero_2": "re_veronica_kr",
             "logo": "witcher4_kr",
@@ -1033,14 +1060,15 @@
             "items": [
               { "name": "Gen.G (LoL · 한국)", "badge": "LCK 대표", "lead": true },
               { "name": "Team Vitality (CS2)", "badge": "서구 유력", "lead": true },
-              { "name": "Team Spirit (Dota 2) · LOUD (발로란트)", "badge": "", "lead": false },
-              { "name": "Team Falcons (CS2 · 로켓리그 2중 지명)", "badge": "이색 기록", "lead": false }
+              { "name": "Team Spirit (Dota 2)", "badge": "", "lead": false },
+              { "name": "Team Falcons (CS2 · 로켓리그 2종목)", "badge": "2슬롯 동시", "lead": false },
+              { "name": "LOUD (Valorant)", "badge": "", "lead": false }
             ]
           }
         ],
         "reddit_tension": [
           "해외 비판: \"TGA 심사단이 롤드컵 성적과 무관하게 매년 관성적으로 Gen.G·Chovy 지명함\"",
-          "스넙 논쟁: 국제전 성과 앞선 LPL BLG·Knight 탈락 지적 vs Yatoro·erde(LOUD) 경합함"
+          "선수상: Chovy · donk · ZywOo 외 Yatoro(Dota 2) · erde(LOUD) 경합 · LPL BLG·Knight 탈락 논쟁함"
         ]
       },
       "notes": "[슬라이드 #21] 이스포츠 3대 부문: 한국 팬들의 관심은 Gen.G와 Chovy(정지훈) 선수의 수상 여부입니다. 다만 해외 레딧에서는 BLG·Knight 탈락 논란과 함께 CS2 진영의 donk·ZywOo·Team Vitality 우세론이 매우 강합니다."
@@ -1096,18 +1124,18 @@
         ],
         "eidr_summary": "사상 첫 Disney+ 동시 생중계 등록 과정에서 <KOTOR>·<킹덤 하츠 4>·<심슨>·<마블 라이벌즈> 4종이 EIDR 연속 번호로 사전 노출됨",
         "nodes": [
-          { "tier": "S", "x": 920, "y": 54, "label": "KOTOR 리메이크 (12.10 영상 유출)", "align": "end" },
-          { "tier": "S", "x": 880, "y": 98, "label": "킹덤 하츠 IV (EIDR 5분 예고편)", "align": "end" },
-          { "tier": "S", "x": 840, "y": 142, "label": "심슨 히트 앤 런 · 마블 라이벌즈 S12", "align": "end" },
-          { "tier": "S", "x": 350, "y": 54, "label": "바이오하자드 베로니카 (12.05 케일리)", "align": "start" },
-          { "tier": "S", "x": 290, "y": 98, "label": "더 위쳐 4 · 스파이로: 어 렐름 비욘드", "align": "start" },
-          { "tier": "S", "x": 220, "y": 142, "label": "툼 레이더 · OD · 케일리 \"SOUL\"(유다)", "align": "start" },
-          { "tier": "A", "x": 900, "y": 218, "label": "페르소나 6 (12.09 SteamDB 갱신)", "align": "end" },
-          { "tier": "A", "x": 620, "y": 260, "label": "인저스티스 3 (워너 DMCA 삭제)", "align": "start" },
-          { "tier": "A", "x": 420, "y": 302, "label": "백 4 블러드 2 · 바이오쇼크 컬렉션", "align": "start" },
-          { "tier": "BC", "x": 540, "y": 368, "label": "스타워즈 제다이 3 · 디비니티 차기작", "align": "start" },
-          { "tier": "BC", "x": 160, "y": 412, "label": "Ghostlights (미검증) · 맥스 페인 · OVR", "align": "start" },
-          { "tier": "D", "x": 250, "y": 490, "label": "아이언맨 (하차) · 헤일로 · 인터갤럭틱 · 블러드본 · HL3 가짜 표", "align": "start" }
+          { "tier": "S", "x": 960, "y": 38, "label": "KOTOR 리메이크 (12.10 영상)", "align": "end" },
+          { "tier": "S", "x": 330, "y": 68, "label": "바이오하자드 베로니카 (12.05 케일리)", "align": "start" },
+          { "tier": "S", "x": 870, "y": 98, "label": "킹덤 하츠 IV (EIDR 5분)", "align": "end" },
+          { "tier": "S", "x": 280, "y": 128, "label": "더 위쳐 4 · 스파이로: 어 렐름 비욘드", "align": "start" },
+          { "tier": "S", "x": 830, "y": 158, "label": "심슨 히트 앤 런 · 마블 라이벌즈 S12", "align": "end" },
+          { "tier": "S", "x": 240, "y": 188, "label": "툼 레이더 · OD · 케일리 \"SOUL\"(유다)", "align": "start" },
+          { "tier": "A", "x": 930, "y": 242, "label": "페르소나 6 (12.09 SteamDB)", "align": "end" },
+          { "tier": "A", "x": 610, "y": 278, "label": "인저스티스 3 (워너 DMCA 삭제)", "align": "start" },
+          { "tier": "A", "x": 440, "y": 314, "label": "백 4 블러드 2 · 바이오쇼크 컬렉션", "align": "start" },
+          { "tier": "BC", "x": 540, "y": 376, "label": "스타워즈 제다이 3 · 디비니티 차기작", "align": "start" },
+          { "tier": "BC", "x": 175, "y": 418, "label": "Ghostlights (미검증) · 맥스 페인 · OVR", "align": "start" },
+          { "tier": "D", "x": 210, "y": 488, "label": "아이언맨(하차) · 헤일로 · 인터갤럭틱 · 블러드본 · HL3 가짜 표", "align": "start" }
         ]
       },
       "notes": "[슬라이드 #23] 루머 공신력 매트릭스: 3부 월드 프리미어 루머는 물증(EIDR·SteamDB·DMCA), 주최자 티저, 스튜디오 정황, 내부자 티어(1~5) 네 개의 렌즈로 판독합니다. Disney+ 첫 생중계용 EIDR 등록이 4대 작품 연속 유출을 부른 배경을 설명합니다."
@@ -1206,7 +1234,7 @@
       "section_tag": "TIER S · 케일리 티저",
       "tag_tone": "emerald",
       "title": "TIER S · 바이오하자드 베로니카 & 더 위쳐 4",
-      "sub": "제프 케일리 공식 X 초대장 티저 & 한국어 공식 로고 확보 완료",
+      "sub": "제프 케일리 X 티저 & 한국어 SteamDB 포착",
       "layout": "rumor_dual_hero",
       "data": {
         "cards": [
@@ -1222,7 +1250,7 @@
             "bullets": [
               "케일리 12.05 직접 초대장 게시 · <strong>클레어 레드필드 실기 첫 공개</strong> 유력함",
               "Dusk Golem(내용 강점·일정 오차): <레퀴엠> 피드백 반영해 <strong>2027.08~11</strong> 목표함",
-              "Switch 2 동시 출시 및 Steam 한국어 공식 로고 등록 완료됨"
+              "SteamDB 한국어 공식 로고 등록 포착됨 · Switch 2 동시 출시 유력함"
             ]
           },
           {
@@ -1543,7 +1571,7 @@
           {
             "tier": "TIER C · 25~30%",
             "title": "맥스 페인 1&2 리메이크 · Project OVR",
-            "hero": "control_resonant",
+            "hero": "max_payne",
             "source": "Noirvember 티징 · 물증 부재",
             "desc": "마케팅 전권이 <GTA VI>에 집중한 락스타에 있어 등판 불투명함"
           }
@@ -1573,22 +1601,26 @@
           {
             "num": "AXIS 01",
             "title": "상업의 극한 vs 작가주의",
-            "desc": "MC 99점 <GTA VI>의 스펙터클 독주와 뉴 위어드 미학을 벼린 <컨트롤: 레조넌트>의 대립임"
+            "desc": "MC 99점 <GTA VI>의 스펙터클 독주와 뉴 위어드 미학을 벼린 <컨트롤: 레조넌트>의 대립임",
+            "pair": "GTA VI vs 컨트롤: 레조넌트"
           },
           {
             "num": "AXIS 02",
             "title": "신작 vs 기억의 재호명",
-            "desc": "28년 만의 <오카리나> 논쟁부터 <KOTOR>·<베로니카>·<툼 레이더> 리메이크 물결임"
+            "desc": "28년 만의 <오카리나> 논쟁부터 <KOTOR>·<베로니카>·<툼 레이더> 리메이크 물결임",
+            "pair": "오카리나 vs KOTOR · 베로니카"
           },
           {
             "num": "AXIS 03",
             "title": "서구 비평계 vs 아시아 약진",
-            "desc": "본상 입성 <팬텀 블레이드 제로>·일본 명가들과 <붉은사막>·국산 신작의 도전임"
+            "desc": "본상 입성 <팬텀 블레이드 제로>·일본 명가들과 <붉은사막>·국산 신작의 도전임",
+            "pair": "팬텀 블레이드 제로 vs 붉은사막"
           },
           {
             "num": "AXIS 04",
             "title": "스튜디오 제작자 vs 플레이어",
-            "desc": "신설 <Best User Creation>과 100% 팬 투표 <Players' Voice>가 연 공동 저자 시대임"
+            "desc": "신설 <Best User Creation>과 100% 팬 투표 <Players' Voice>가 연 공동 저자 시대임",
+            "pair": "User Creation vs Players' Voice"
           }
         ],
         "epilogue": "트로피의 주인은 내일 검색창에 남지만, 오늘 처음 마주한 예고편은 앞으로 수년간의 기다림이 됨"

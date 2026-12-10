@@ -165,10 +165,11 @@ HERO_SPECS = {
     "gta6": ("url", "https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_With_Logos_landscape.04l3xybfa4~6m.jpg", {"max_w": 860, "fallback_kind": "official"}),
     "gta6_clean": ("url", "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg", {"max_w": 860, "fallback_kind": "official"}),
     "re_requiem": ("steam", 3764200, {"max_w": 860, "fallback_kind": "official"}),
-    "control_resonant": ("steam", 3669870, {"max_w": 860, "fallback_kind": "official"}),
+    "control_resonant": ("steam_shot", 3669870, {"shot_idx": 1, "max_w": 860, "fallback_kind": "official"}),
     "pbz": ("steam", 4115450, {"max_w": 860, "fallback_kind": "official"}),
     "zelda_oot_kr": ("url", "https://store.nintendo.co.kr/media/wysiwyg/okarina.jpg", {"max_w": 860, "crop_aspect": 16 / 9, "fallback_kind": "official"}),
-    "007": ("steam", 3768760, {"max_w": 860, "fallback_kind": "official"}),
+    "007": ("steam_shot", 3768760, {"shot_idx": 2, "max_w": 860, "fallback_kind": "official"}),
+    "max_payne": ("steam_shot", 204100, {"shot_idx": 0, "max_w": 640, "fallback_kind": "franchise_official"}),
     # Fixed broken / low-res heroes
     "nakwon": ("steam", 2582960, {"max_w": 720, "verify_name": ["낙원", "NAKWON"], "prefer_screenshot_if_hero_dim": True, "fallback_kind": "official"}),
     "spyro": ("steam", 4245560, {"max_w": 720, "prefer_screenshot_if_hero_dim": True, "fallback_kind": "official"}),
@@ -187,11 +188,11 @@ HERO_SPECS = {
     "kh4": ("steam", 3216600, {"max_w": 720, "prefer_screenshot_if_hero_dim": True, "fallback_kind": "official"}),
     "simpsons_hitrun": ("url", "https://static.wikia.nocookie.net/simpsons/images/8/83/HitandRun.jpg/revision/latest", {"referer": "https://simpsons.fandom.com/", "max_w": 680, "crop_aspect": 16 / 10, "top_bias": 0.18, "fallback_kind": "franchise_official"}),
     "marvel_rivals": ("steam", 2767030, {"max_w": 700, "fallback_kind": "official"}),
-    "injustice3": ("steam", 627270, {"max_w": 680, "fallback_kind": "franchise_official"}),
-    "b4b2": ("steam", 924970, {"max_w": 680, "fallback_kind": "franchise_official"}),
+    "injustice3": ("steam_shot", 627270, {"shot_idx": 0, "max_w": 640, "fallback_kind": "franchise_official"}),
+    "b4b2": ("steam_shot", 924970, {"shot_idx": 1, "max_w": 640, "fallback_kind": "franchise_official"}),
     "bioshock": ("steam", 409710, {"max_w": 680, "fallback_kind": "franchise_official"}),
     "jedi3": ("steam", 1774580, {"max_w": 680, "fallback_kind": "franchise_official"}),
-    "divinity": ("steam", 435150, {"max_w": 680, "fallback_kind": "franchise_official"}),
+    "divinity": ("steam_shot", 435150, {"shot_idx": 1, "max_w": 600, "fallback_kind": "franchise_official"}),
     "ghostlights": ("steam", 1888160, {"max_w": 680, "fallback_kind": "franchise_official"}),
     "valorant": ("url", "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d6f9abc307f2b222d0e8c9ea8b48361957b76e5d-1920x1080.jpg", {"max_w": 680, "fallback_kind": "official"}),
     "atomic_cube": ("steam", 3230430, {"max_w": 700, "fallback_kind": "official"}),
@@ -230,7 +231,7 @@ HERO_SPECS = {
     "create_aeronautics": ("url", "https://i.ytimg.com/vi/SO8tpWfZjGk/maxresdefault.jpg", {"max_w": 680, "fallback_kind": "official"}),
     "nopixel": ("url", "https://www.nopixel.net/api/media/file/GTARP_NoPixel_Keyart_16x9.webp", {"max_w": 680, "fallback_kind": "official"}),
     "yeonun_kr": ("steam", 3564740, {"max_w": 680, "fallback_kind": "official"}),
-    "endfield": ("url", "https://web-static.hg-cdn.com/upload/image/20261124/963ff6adbd68b9c046b56c555e6b75c6.jpg", {"max_w": 700, "fallback_kind": "official"}),
+    "endfield": ("url", "https://web-static.hg-cdn.com/upload/image/20261121/c98ae7151d6b0f497697f55792ccd7be.png", {"max_w": 640, "fallback_kind": "official"}),
     "arc_raiders": ("steam", 1808500, {"max_w": 680, "fallback_kind": "official"}),
     "witcher3": ("steam", 292030, {"max_w": 680, "fallback_kind": "official"}),
     "helldivers2": ("steam", 553850, {"max_w": 680, "fallback_kind": "official"}),
@@ -285,27 +286,27 @@ LOGO_SPECS = {
 
 
 PORTRAIT_SPECS = {
-    "keighley": ("https://upload.wikimedia.org/wikipedia/commons/f/f0/Geoff_Keighley_-_19th_Annual_Game_Developers_Choice_Awards_%28D5X_8647%29_%28cropped%29.jpg", None),
-    "goodman": ("https://static.wixstatic.com/media/eaae4a_40a1c47b50e74290847901876937b424~mv2.jpg/v1/fill/w_1080,h_720,al_c/eaae4a_40a1c47b50e74290847901876937b424~mv2.jpg", None),
-    "broche": ("https://upload.wikimedia.org/wikipedia/commons/7/78/Guillaume_Broche_%E2%80%93_The_Game_Awards_2025_%281%29.jpg", None),
-    "justice": ("https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg/500px-RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg", None),
-    "schafer": ("https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Hunter_Schafer-64188.jpg/500px-Hunter_Schafer-64188.jpg", None),
-    "lillis": ("https://upload.wikimedia.org/wikipedia/commons/8/8c/Sophia_lillis_nancy_drew_2019_2.png", None),
-    "donnie_yen": ("https://upload.wikimedia.org/wikipedia/commons/1/19/Donnie_Yen_20250323.jpg", None),
-    "casey_hudson": ("https://static.wikia.nocookie.net/starwars/images/c/ce/Casey-Hudson.jpg/revision/latest", "https://starwars.fandom.com/"),
-    "manny_perez": ("https://static.wikia.nocookie.net/gtawiki/images/3/3e/ManniLPerez-VoiceActress.png/revision/latest", "https://gta.fandom.com/"),
-    "angela_santalbano": ("https://static.wikia.nocookie.net/residentevil/images/e/e9/Angela_Sant%27Albano.jpg/revision/latest", "https://residentevil.fandom.com/"),
-    "liam_mcintyre": ("https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg/500px-Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg", None),
-    "patrick_gibson": ("https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Patrick_Gibson_at_MCM_Brum_2026_01.jpg/500px-Patrick_Gibson_at_MCM_Brum_2026_01.jpg", None),
-    "rahul_kohli": ("https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Rahul_Kohli_April_2015.jpg/500px-Rahul_Kohli_April_2015.jpg", None),
-    "ishowspeed": ("https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/500px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg", None),
-    "cdawgva": ("https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/CDawgVA%2C_2023.jpg/500px-CDawgVA%2C_2023.jpg", None),
-    "ohnepixel": ("https://yt3.googleusercontent.com/tb7-j1OZo92x70bPQkAJ77FahDNkKMVbqbGNlVj5m5Ej7zy91ME7yb-23OhFh9z0X9Pap3X9ag=s900-c-k-c0x00ffffff-no-rj", None),
-    "cellbit": ("https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Cellbit_com_seu_cachorrinho_%28Eredin%29.png/500px-Cellbit_com_seu_cachorrinho_%28Eredin%29.png", None),
-    "lilsimsie": ("https://images.squarespace-cdn.com/content/v1/65eb2e27f2c70f03f88f6050/0a5294a8-118b-44b5-a5a1-83f15fdacf45/image.jpg", None),
-    "chovy": ("https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Chovy_MSI_2025.jpg/500px-Chovy_MSI_2025.jpg", None),
-    "donk": ("https://img-cdn.hltv.org/playerbodyshot/xVbHhluSLk5eWQqcYL-bBY.png?ixlib=java-2.1.0&w=400&s=8e517263589f06013ef1459fe040ec82", None),
-    "zywoo": ("https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/ZywOo_StarLadder_Budapest_Major_2025.jpg/500px-ZywOo_StarLadder_Budapest_Major_2025.jpg", None),
+    "keighley": ("https://upload.wikimedia.org/wikipedia/commons/8/8b/Geoff_Keighley_Gameslab_2018_%28cropped%29.jpeg", None, None),
+    "goodman": ("https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Sydnee_Goodman_at_the_Venice_Canals%2C_2019_-_47634226161.jpg/960px-Sydnee_Goodman_at_the_Venice_Canals%2C_2019_-_47634226161.jpg", None, None),
+    "broche": ("https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Guillaume_Broche_and_Austin_Wintory_%E2%80%93_The_Game_Awards_2025.jpg/960px-Guillaume_Broche_and_Austin_Wintory_%E2%80%93_The_Game_Awards_2025.jpg", None, (0.0, 0.30, 0.47)),
+    "justice": ("https://upload.wikimedia.org/wikipedia/commons/7/7d/Justice_%28band%29.jpg", None, None),
+    "schafer": ("https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Hunter_Schafer-64188.jpg/500px-Hunter_Schafer-64188.jpg", None, None),
+    "lillis": ("https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/MKr22359_Sophia_Lillis_%28The_Adults%2C_Berlinale_2023%29.jpg/960px-MKr22359_Sophia_Lillis_%28The_Adults%2C_Berlinale_2023%29.jpg", None, None),
+    "donnie_yen": ("https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Donnie_Yen_Formal.jpeg/960px-Donnie_Yen_Formal.jpeg", None, None),
+    "casey_hudson": ("https://static.wikia.nocookie.net/starwars/images/c/ce/Casey-Hudson.jpg/revision/latest", "https://starwars.fandom.com/", None),
+    "manny_perez": ("https://static.wikia.nocookie.net/gtawiki/images/3/3e/ManniLPerez-VoiceActress.png/revision/latest", "https://gta.fandom.com/", None),
+    "angela_santalbano": ("https://static.wikia.nocookie.net/residentevil/images/e/e9/Angela_Sant%27Albano.jpg/revision/latest", "https://residentevil.fandom.com/", None),
+    "liam_mcintyre": ("https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg/500px-Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg", None, None),
+    "patrick_gibson": ("https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Patrick_Gibson_at_MCM_Brum_2026_01.jpg/500px-Patrick_Gibson_at_MCM_Brum_2026_01.jpg", None, None),
+    "rahul_kohli": ("https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Rahul_Kohli_%2816438196723%29.jpg/960px-Rahul_Kohli_%2816438196723%29.jpg", None, None),
+    "ishowspeed": ("https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/500px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg", None, None),
+    "cdawgva": ("https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/CDawgVA%2C_2023.jpg/500px-CDawgVA%2C_2023.jpg", None, None),
+    "ohnepixel": ("https://upload.wikimedia.org/wikipedia/commons/3/39/OhnePixel_%28Mark_Zimmermann%29_on_August_20%2C_2026.png", None, None),
+    "cellbit": ("https://static.wikia.nocookie.net/ordemparanormal/images/a/a3/Cellbit.jpg/revision/latest?path-prefix=pt-br", "https://ordemparanormal.fandom.com/", None),
+    "lilsimsie": ("https://images.squarespace-cdn.com/content/v1/65eb2e27f2c70f03f88f6050/0a5294a8-118b-44b5-a5a1-83f15fdacf45/image.jpg", None, None),
+    "chovy": ("https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Chovy_MSI_2025.jpg/500px-Chovy_MSI_2025.jpg", None, None),
+    "donk": ("https://img-cdn.hltv.org/playerbodyshot/xVbHhluSLk5eWQqcYL-bBY.png?ixlib=java-2.1.0&w=400&s=8e517263589f06013ef1459fe040ec82", None, None),
+    "zywoo": ("https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/ZywOo_StarLadder_Budapest_Major_2025.jpg/500px-ZywOo_StarLadder_Budapest_Major_2025.jpg", None, None),
 }
 
 
@@ -318,26 +319,47 @@ def compute_png_luminance(im_rgba: Image.Image) -> float:
     return float((0.299 * rgb[:, 0] + 0.587 * rgb[:, 1] + 0.114 * rgb[:, 2]).mean())
 
 
+def ensure_svg_dims(svg_text: str) -> str:
+    m_svg = re.search(r"<svg\b[^>]*>", svg_text, re.I)
+    if not m_svg:
+        return svg_text
+    tag = m_svg.group(0)
+    if re.search(r"\bwidth\s*=", tag, re.I) and re.search(r"\bheight\s*=", tag, re.I):
+        return svg_text
+    m_vb = re.search(r'viewBox\s*=\s*["\']\s*[-\d.]+\s+[-\d.]+\s+([\d.]+)\s+([\d.]+)\s*["\']', tag, re.I)
+    if not m_vb:
+        return svg_text
+    w = max(1, int(round(float(m_vb.group(1)))))
+    h = max(1, int(round(float(m_vb.group(2)))))
+    if w > 800:
+        h = max(1, int(round(h * 500 / w)))
+        w = 500
+    new_tag = tag[:-1] + f' width="{w}" height="{h}">'
+    return svg_text[:m_svg.start()] + new_tag + svg_text[m_svg.end():]
+
+
 def estimate_svg_luminance(svg_text: str) -> float:
-    # Support 6-digit and 3-digit hex colors, plus implicit default black fill
+    cleaned = re.sub(r"<mask\b[^>]*>.*?</mask>", "", svg_text, flags=re.I | re.S)
     lums = []
-    for h in re.findall(r"(?:fill|stroke)\s*[:=]\s*['\"]?#([0-9a-fA-F]{6})\b", svg_text, re.I):
+    for h in re.findall(r"(?:fill|stroke|stop-color)\s*[:=]\s*['\"]?#([0-9a-fA-F]{6})\b", cleaned, re.I):
         r, g, b = int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
         lums.append(0.299 * r + 0.587 * g + 0.114 * b)
-    for h3 in re.findall(r"(?:fill|stroke)\s*[:=]\s*['\"]?#([0-9a-fA-F]{3})\b(?![0-9a-fA-F])", svg_text, re.I):
+    for h3 in re.findall(r"(?:fill|stroke|stop-color)\s*[:=]\s*['\"]?#([0-9a-fA-F]{3})\b(?![0-9a-fA-F])", cleaned, re.I):
         r, g, b = int(h3[0] * 2, 16), int(h3[1] * 2, 16), int(h3[2] * 2, 16)
         lums.append(0.299 * r + 0.587 * g + 0.114 * b)
-    if re.search(r"<(path|polygon|rect|circle)\b(?![^>]*\bfill=)", svg_text, re.I) and "fill=\"#" not in svg_text.lower() and "fill:#" not in svg_text.lower():
-        lums.append(0.0)
-    # Special case: Gen.G / multi-tone where dark text paths omit fill while one path has gold
-    if re.search(r"<g\b(?![^>]*\bfill=)", svg_text, re.I) and re.search(r"<path\b(?![^>]*\bfill=)", svg_text, re.I):
-        lums.append(0.0)
-        lums.append(0.0)
-    if not lums:
-        if "white" in svg_text.lower():
+    uniq_lums = list(dict.fromkeys(round(x, 1) for x in lums))
+    # Only treat shapes as default-black when they lack fill=, class=, AND style=fill
+    has_unstyled_shape = bool(re.search(r"<(path|polygon|rect|circle)\b(?![^>]*(?:\bfill=|\bclass=|fill\s*:))", cleaned, re.I))
+    if has_unstyled_shape:
+        uniq_lums.extend([0.0, 0.0])
+    if not uniq_lums:
+        if "white" in cleaned.lower():
             return 240.0
         return 0.0
-    return float(sum(lums) / len(lums))
+    # Logos containing pure white (#FFFFFF) foreground text/elements require a dark plate
+    if 255.0 in uniq_lums and max(uniq_lums) == 255.0:
+        return max(140.0, float(sum(uniq_lums) / len(uniq_lums)))
+    return float(sum(uniq_lums) / len(uniq_lums))
 
 
 def process_one_hero(item: tuple) -> tuple[str, dict | None, str | None]:
@@ -357,6 +379,18 @@ def process_one_hero(item: tuple) -> tuple[str, dict | None, str | None]:
             if not passes_hero_gate(w, h, b, std):
                 raise ValueError(f"Gate fail: {w}x{h} {b}B std={std}")
             src_used = url
+        elif kind == "steam_shot":
+            appid = spec[1]
+            shot_idx = opts.get("shot_idx", 0)
+            info = get_steam_appinfo(appid)
+            shots = info.get("screenshots", [])
+            if shot_idx >= len(shots):
+                raise ValueError(f"Steam appid {appid} missing screenshot index {shot_idx}")
+            src_used = shots[shot_idx]["path_full"]
+            raw = fetch_bytes(src_used)
+            out_path, w, h, b, std = save_hero_webp(key, raw, max_w=max_w, crop_aspect=crop_aspect, top_bias=top_bias)
+            if not passes_hero_gate(w, h, b, std):
+                raise ValueError(f"Gate fail: {w}x{h} {b}B std={std}")
         elif kind == "steam":
             appid = spec[1]
             prefer_shot = opts.get("prefer_screenshot_if_hero_dim", False)
@@ -456,7 +490,9 @@ def process_one_logo(item: tuple) -> tuple[str, dict | None, str | None]:
         if kind == "local_svg":
             if not os.path.exists(src):
                 raise FileNotFoundError(src)
-            svg_text = open(src, "r", encoding="utf-8", errors="ignore").read()
+            svg_text = ensure_svg_dims(open(src, "r", encoding="utf-8", errors="ignore").read())
+            with open(src, "w", encoding="utf-8") as f:
+                f.write(svg_text)
             lum = round(estimate_svg_luminance(svg_text), 1)
             plate = "light" if lum < 115 else "dark"
             b = os.path.getsize(src)
@@ -476,10 +512,10 @@ def process_one_logo(item: tuple) -> tuple[str, dict | None, str | None]:
 
         if kind == "svg_url":
             raw = fetch_bytes(src)
-            svg_text = raw.decode("utf-8", errors="ignore")
+            svg_text = ensure_svg_dims(raw.decode("utf-8", errors="ignore"))
             out_path = os.path.join(LOGO_DIR, f"{key}.svg")
-            with open(out_path, "wb") as f:
-                f.write(raw)
+            with open(out_path, "w", encoding="utf-8") as f:
+                f.write(svg_text)
             lum = round(estimate_svg_luminance(svg_text), 1)
             plate = "light" if lum < 115 else "dark"
             b = os.path.getsize(out_path)
@@ -564,7 +600,7 @@ def process_one_logo(item: tuple) -> tuple[str, dict | None, str | None]:
 
 
 def process_one_portrait(item: tuple) -> tuple[str, dict | None, str | None]:
-    key, (url, referer) = item
+    key, (url, referer, custom_crop) = item
     try:
         raw = fetch_bytes(url, referer=referer)
         im = Image.open(BytesIO(raw))
@@ -576,13 +612,20 @@ def process_one_portrait(item: tuple) -> tuple[str, dict | None, str | None]:
             im = im.convert("RGB")
 
         w, h = im.size
-        side = min(w, h)
-        if h > w:
-            y0 = int(round((h - side) * 0.10))
-            im = im.crop((0, y0, side, y0 + side))
-        elif w > h:
-            x0 = (w - side) // 2
-            im = im.crop((x0, 0, x0 + side, side))
+        if custom_crop is not None:
+            xf, yf, sf = custom_crop
+            side = int(round(w * sf))
+            x0 = max(0, min(w - side, int(round(w * xf))))
+            y0 = max(0, min(h - side, int(round(h * yf))))
+            im = im.crop((x0, y0, x0 + side, y0 + side))
+        else:
+            side = min(w, h)
+            if h > w:
+                y0 = int(round((h - side) * 0.02))
+                im = im.crop((0, y0, side, y0 + side))
+            elif w > h:
+                x0 = (w - side) // 2
+                im = im.crop((x0, 0, x0 + side, side))
 
         target = min(320, max(240, side))
         if side != target:

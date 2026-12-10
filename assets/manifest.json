@@ -122,10 +122,10 @@
         860,
         484
       ],
-      "bytes": 24256,
-      "kb": 23.7,
-      "rgb_std": 42.01,
-      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796906878",
+      "bytes": 31684,
+      "kb": 30.9,
+      "rgb_std": 56.45,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.1920x1080.jpg?t=1796909401",
       "fallback_kind": "official"
     },
     "pbz": {
@@ -156,13 +156,25 @@
       "path": "assets/heroes/007.webp",
       "dims": [
         860,
-        278
+        484
       ],
-      "bytes": 13310,
-      "kb": 13.0,
-      "rgb_std": 67.48,
-      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/library_hero_2x.jpg",
+      "bytes": 12814,
+      "kb": 12.5,
+      "rgb_std": 36.08,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/43c8cf3875cb6643ac7d8244e9fd39381609814a/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?t=1796908549",
       "fallback_kind": "official"
+    },
+    "max_payne": {
+      "path": "assets/heroes/max_payne.webp",
+      "dims": [
+        640,
+        389
+      ],
+      "bytes": 22346,
+      "kb": 21.8,
+      "rgb_std": 43.9,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204100/ss_84fc2ba217ce04ec4b782f9f5ccc09d20980f220.1920x1080.jpg?t=1718391374",
+      "fallback_kind": "franchise_official"
     },
     "nakwon": {
       "path": "assets/heroes/nakwon.webp",
@@ -347,25 +359,25 @@
     "injustice3": {
       "path": "assets/heroes/injustice3.webp",
       "dims": [
-        616,
-        353
+        640,
+        360
       ],
-      "bytes": 20822,
-      "kb": 20.3,
-      "rgb_std": 48.02,
-      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/capsule_616x353.jpg",
+      "bytes": 20648,
+      "kb": 20.2,
+      "rgb_std": 48.36,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/ss_5d23a78b6a43cc6cea92166b101bd28351030f59.1920x1080.jpg?t=1793829728",
       "fallback_kind": "franchise_official"
     },
     "b4b2": {
       "path": "assets/heroes/b4b2.webp",
       "dims": [
-        616,
-        353
+        640,
+        360
       ],
-      "bytes": 25484,
-      "kb": 24.9,
-      "rgb_std": 42.03,
-      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/924970/capsule_616x353.jpg",
+      "bytes": 13012,
+      "kb": 12.7,
+      "rgb_std": 32.14,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924970/ss_61ba5c1e5ff0992738255a3c6679fdbc2cd659de.1920x1080.jpg?t=1793901590",
       "fallback_kind": "franchise_official"
     },
     "bioshock": {
@@ -395,13 +407,13 @@
     "divinity": {
       "path": "assets/heroes/divinity.webp",
       "dims": [
-        616,
-        353
+        600,
+        338
       ],
-      "bytes": 35154,
-      "kb": 34.3,
-      "rgb_std": 77.57,
-      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/capsule_616x353.jpg",
+      "bytes": 51158,
+      "kb": 50.0,
+      "rgb_std": 63.28,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/435150/ss_34a428cdd26113e8645b77331d9fc82fcc50a4a2.1920x1080.jpg?t=1765811123",
       "fallback_kind": "franchise_official"
     },
     "ghostlights": {
@@ -863,13 +875,13 @@
     "endfield": {
       "path": "assets/heroes/endfield.webp",
       "dims": [
-        700,
-        394
+        640,
+        360
       ],
-      "bytes": 28452,
-      "kb": 27.8,
-      "rgb_std": 70.86,
-      "source_url": "https://web-static.hg-cdn.com/upload/image/20261124/963ff6adbd68b9c046b56c555e6b75c6.jpg",
+      "bytes": 31218,
+      "kb": 30.5,
+      "rgb_std": 72.61,
+      "source_url": "https://web-static.hg-cdn.com/upload/image/20261121/c98ae7151d6b0f497697f55792ccd7be.png",
       "fallback_kind": "official"
     },
     "arc_raiders": {
@@ -1292,10 +1304,10 @@
       "path": "assets/logos/gta6_vi.svg",
       "kr": false,
       "dims": null,
-      "bytes": 42172,
-      "kb": 41.2,
-      "lum": 107.0,
-      "plate": "light",
+      "bytes": 42342,
+      "kb": 41.3,
+      "lum": 140.0,
+      "plate": "dark",
       "source_url": "local:gta6_vi.svg",
       "fallback_kind": "official"
     },
@@ -1303,10 +1315,10 @@
       "path": "assets/logos/2xko.svg",
       "kr": false,
       "dims": null,
-      "bytes": 1844,
+      "bytes": 1894,
       "kb": 1.8,
-      "lum": 49.0,
-      "plate": "light",
+      "lum": 122.5,
+      "plate": "dark",
       "source_url": "local:2xko.svg",
       "fallback_kind": "official"
     },
@@ -1451,7 +1463,7 @@
       "path": "assets/logos/geng.svg",
       "kr": false,
       "dims": null,
-      "bytes": 5498,
+      "bytes": 5510,
       "kb": 5.4,
       "lum": 46.0,
       "plate": "light",
@@ -1462,7 +1474,7 @@
       "path": "assets/logos/vitality.svg",
       "kr": false,
       "dims": null,
-      "bytes": 1731,
+      "bytes": 1757,
       "kb": 1.7,
       "lum": 0.0,
       "plate": "light",
@@ -1473,8 +1485,8 @@
       "path": "assets/logos/spirit.svg",
       "kr": false,
       "dims": null,
-      "bytes": 1370,
-      "kb": 1.3,
+      "bytes": 1409,
+      "kb": 1.4,
       "lum": 0.0,
       "plate": "light",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Team_Spirit_new_em.svg",
@@ -1488,10 +1500,10 @@
         320,
         320
       ],
-      "bytes": 10412,
-      "kb": 10.2,
-      "rgb_std": 61.9,
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Geoff_Keighley_-_19th_Annual_Game_Developers_Choice_Awards_%28D5X_8647%29_%28cropped%29.jpg",
+      "bytes": 11230,
+      "kb": 11.0,
+      "rgb_std": 63.87,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Geoff_Keighley_Gameslab_2018_%28cropped%29.jpeg",
       "fallback_kind": "official"
     },
     "goodman": {
@@ -1500,10 +1512,10 @@
         320,
         320
       ],
-      "bytes": 8166,
-      "kb": 8.0,
-      "rgb_std": 64.91,
-      "source_url": "https://static.wixstatic.com/media/eaae4a_40a1c47b50e74290847901876937b424~mv2.jpg/v1/fill/w_1080,h_720,al_c/eaae4a_40a1c47b50e74290847901876937b424~mv2.jpg",
+      "bytes": 10068,
+      "kb": 9.8,
+      "rgb_std": 64.35,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Sydnee_Goodman_at_the_Venice_Canals%2C_2019_-_47634226161.jpg/960px-Sydnee_Goodman_at_the_Venice_Canals%2C_2019_-_47634226161.jpg",
       "fallback_kind": "official"
     },
     "broche": {
@@ -1512,10 +1524,10 @@
         320,
         320
       ],
-      "bytes": 6426,
-      "kb": 6.3,
-      "rgb_std": 38.89,
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Guillaume_Broche_%E2%80%93_The_Game_Awards_2025_%281%29.jpg",
+      "bytes": 13146,
+      "kb": 12.8,
+      "rgb_std": 51.01,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Guillaume_Broche_and_Austin_Wintory_%E2%80%93_The_Game_Awards_2025.jpg/960px-Guillaume_Broche_and_Austin_Wintory_%E2%80%93_The_Game_Awards_2025.jpg",
       "fallback_kind": "official"
     },
     "justice": {
@@ -1524,10 +1536,10 @@
         320,
         320
       ],
-      "bytes": 7828,
-      "kb": 7.6,
-      "rgb_std": 35.45,
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg/500px-RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg",
+      "bytes": 12200,
+      "kb": 11.9,
+      "rgb_std": 64.82,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Justice_%28band%29.jpg",
       "fallback_kind": "official"
     },
     "schafer": {
@@ -1536,22 +1548,22 @@
         320,
         320
       ],
-      "bytes": 15904,
-      "kb": 15.5,
-      "rgb_std": 87.28,
+      "bytes": 15332,
+      "kb": 15.0,
+      "rgb_std": 87.41,
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Hunter_Schafer-64188.jpg/500px-Hunter_Schafer-64188.jpg",
       "fallback_kind": "official"
     },
     "lillis": {
       "path": "assets/portraits/lillis.webp",
       "dims": [
-        243,
-        243
+        320,
+        320
       ],
-      "bytes": 6628,
-      "kb": 6.5,
-      "rgb_std": 72.26,
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sophia_lillis_nancy_drew_2019_2.png",
+      "bytes": 17628,
+      "kb": 17.2,
+      "rgb_std": 86.12,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/MKr22359_Sophia_Lillis_%28The_Adults%2C_Berlinale_2023%29.jpg/960px-MKr22359_Sophia_Lillis_%28The_Adults%2C_Berlinale_2023%29.jpg",
       "fallback_kind": "official"
     },
     "donnie_yen": {
@@ -1560,10 +1572,10 @@
         320,
         320
       ],
-      "bytes": 9024,
-      "kb": 8.8,
-      "rgb_std": 84.23,
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Donnie_Yen_20250323.jpg",
+      "bytes": 6482,
+      "kb": 6.3,
+      "rgb_std": 76.93,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Donnie_Yen_Formal.jpeg/960px-Donnie_Yen_Formal.jpeg",
       "fallback_kind": "official"
     },
     "casey_hudson": {
@@ -1572,9 +1584,9 @@
         320,
         320
       ],
-      "bytes": 4140,
+      "bytes": 4102,
       "kb": 4.0,
-      "rgb_std": 40.37,
+      "rgb_std": 39.95,
       "source_url": "https://static.wikia.nocookie.net/starwars/images/c/ce/Casey-Hudson.jpg/revision/latest",
       "fallback_kind": "official"
     },
@@ -1584,9 +1596,9 @@
         320,
         320
       ],
-      "bytes": 9804,
-      "kb": 9.6,
-      "rgb_std": 98.08,
+      "bytes": 9750,
+      "kb": 9.5,
+      "rgb_std": 98.0,
       "source_url": "https://static.wikia.nocookie.net/gtawiki/images/3/3e/ManniLPerez-VoiceActress.png/revision/latest",
       "fallback_kind": "official"
     },
@@ -1596,9 +1608,9 @@
         320,
         320
       ],
-      "bytes": 9568,
-      "kb": 9.3,
-      "rgb_std": 58.41,
+      "bytes": 9278,
+      "kb": 9.1,
+      "rgb_std": 57.61,
       "source_url": "https://static.wikia.nocookie.net/residentevil/images/e/e9/Angela_Sant%27Albano.jpg/revision/latest",
       "fallback_kind": "official"
     },
@@ -1608,9 +1620,9 @@
         320,
         320
       ],
-      "bytes": 8834,
-      "kb": 8.6,
-      "rgb_std": 51.3,
+      "bytes": 8686,
+      "kb": 8.5,
+      "rgb_std": 51.27,
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg/500px-Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg",
       "fallback_kind": "official"
     },
@@ -1620,9 +1632,9 @@
         320,
         320
       ],
-      "bytes": 8024,
+      "bytes": 8008,
       "kb": 7.8,
-      "rgb_std": 60.32,
+      "rgb_std": 58.98,
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Patrick_Gibson_at_MCM_Brum_2026_01.jpg/500px-Patrick_Gibson_at_MCM_Brum_2026_01.jpg",
       "fallback_kind": "official"
     },
@@ -1632,10 +1644,10 @@
         320,
         320
       ],
-      "bytes": 8286,
-      "kb": 8.1,
-      "rgb_std": 53.96,
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Rahul_Kohli_April_2015.jpg/500px-Rahul_Kohli_April_2015.jpg",
+      "bytes": 6920,
+      "kb": 6.8,
+      "rgb_std": 64.4,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Rahul_Kohli_%2816438196723%29.jpg/960px-Rahul_Kohli_%2816438196723%29.jpg",
       "fallback_kind": "official"
     },
     "ishowspeed": {
@@ -1644,9 +1656,9 @@
         320,
         320
       ],
-      "bytes": 16680,
-      "kb": 16.3,
-      "rgb_std": 71.53,
+      "bytes": 16324,
+      "kb": 15.9,
+      "rgb_std": 71.65,
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/500px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg",
       "fallback_kind": "official"
     },
@@ -1656,9 +1668,9 @@
         320,
         320
       ],
-      "bytes": 8382,
-      "kb": 8.2,
-      "rgb_std": 62.8,
+      "bytes": 8300,
+      "kb": 8.1,
+      "rgb_std": 62.22,
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/CDawgVA%2C_2023.jpg/500px-CDawgVA%2C_2023.jpg",
       "fallback_kind": "official"
     },
@@ -1668,10 +1680,10 @@
         320,
         320
       ],
-      "bytes": 9912,
-      "kb": 9.7,
-      "rgb_std": 61.16,
-      "source_url": "https://yt3.googleusercontent.com/tb7-j1OZo92x70bPQkAJ77FahDNkKMVbqbGNlVj5m5Ej7zy91ME7yb-23OhFh9z0X9Pap3X9ag=s900-c-k-c0x00ffffff-no-rj",
+      "bytes": 5494,
+      "kb": 5.4,
+      "rgb_std": 60.58,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/OhnePixel_%28Mark_Zimmermann%29_on_August_20%2C_2026.png",
       "fallback_kind": "official"
     },
     "cellbit": {
@@ -1680,10 +1692,10 @@
         320,
         320
       ],
-      "bytes": 6952,
-      "kb": 6.8,
-      "rgb_std": 59.08,
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Cellbit_com_seu_cachorrinho_%28Eredin%29.png/500px-Cellbit_com_seu_cachorrinho_%28Eredin%29.png",
+      "bytes": 9890,
+      "kb": 9.7,
+      "rgb_std": 36.38,
+      "source_url": "https://static.wikia.nocookie.net/ordemparanormal/images/a/a3/Cellbit.jpg/revision/latest?path-prefix=pt-br",
       "fallback_kind": "official"
     },
     "lilsimsie": {
@@ -1692,9 +1704,9 @@
         320,
         320
       ],
-      "bytes": 23488,
+      "bytes": 23428,
       "kb": 22.9,
-      "rgb_std": 62.05,
+      "rgb_std": 62.06,
       "source_url": "https://images.squarespace-cdn.com/content/v1/65eb2e27f2c70f03f88f6050/0a5294a8-118b-44b5-a5a1-83f15fdacf45/image.jpg",
       "fallback_kind": "official"
     },
@@ -1704,9 +1716,9 @@
         320,
         320
       ],
-      "bytes": 7278,
+      "bytes": 7260,
       "kb": 7.1,
-      "rgb_std": 77.4,
+      "rgb_std": 77.75,
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Chovy_MSI_2025.jpg/500px-Chovy_MSI_2025.jpg",
       "fallback_kind": "official"
     },
@@ -1716,8 +1728,8 @@
         320,
         320
       ],
-      "bytes": 7078,
-      "kb": 6.9,
+      "bytes": 6972,
+      "kb": 6.8,
       "rgb_std": 59.51,
       "source_url": "https://img-cdn.hltv.org/playerbodyshot/xVbHhluSLk5eWQqcYL-bBY.png?ixlib=java-2.1.0&w=400&s=8e517263589f06013ef1459fe040ec82",
       "fallback_kind": "official"
@@ -1736,9 +1748,9 @@
     }
   },
   "totals": {
-    "total_bytes": 3183823,
-    "total_kb": 3109.2,
-    "total_mb": 3.036,
+    "total_bytes": 3237206,
+    "total_kb": 3161.3,
+    "total_mb": 3.087,
     "breakdown": {
       "brand": {
         "count": 6,
@@ -1751,19 +1763,19 @@
         "kb": 593.2
       },
       "heroes": {
-        "count": 76,
-        "bytes": 1840058,
-        "kb": 1796.9
+        "count": 77,
+        "bytes": 1875460,
+        "kb": 1831.5
       },
       "logos": {
         "count": 36,
-        "bytes": 372399,
-        "kb": 363.7
+        "bytes": 372696,
+        "kb": 364.0
       },
       "portraits": {
         "count": 21,
-        "bytes": 207234,
-        "kb": 202.4
+        "bytes": 224918,
+        "kb": 219.6
       }
     }
   },
