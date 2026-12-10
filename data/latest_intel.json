@@ -1,0 +1,159 @@
+{
+  "fetched_at": "2026-12-10T13:57:34Z",
+  "query": "The Game Awards 2026",
+  "channel_status": {
+    "youtube": {
+      "status": "OK",
+      "ok": true,
+      "count": 5,
+      "backend": "yt-dlp",
+      "error": null
+    },
+    "reddit": {
+      "status": "OK",
+      "ok": true,
+      "count": 5,
+      "backend": "public-web",
+      "error": null
+    },
+    "web": {
+      "status": "OK",
+      "ok": true,
+      "count": 5,
+      "backend": "exa",
+      "error": null
+    },
+    "twitter": {
+      "status": "TIMEOUT",
+      "ok": false,
+      "error": "Subprocess exceeded 20s"
+    }
+  },
+  "diff_summary": {
+    "new_count": 5,
+    "updated_count": 0,
+    "unchanged_count": 10
+  },
+  "items": [
+    {
+      "channel": "youtube",
+      "title": "Hype Trailer: The Game Awards 2026",
+      "url": "https://www.youtube.com/watch?v=qiQQC3mxq_E",
+      "author": "thegameawards",
+      "published_at": null,
+      "snippet": "Celebrate the nominees for The Game Awards 2026 with Geoff Keighley's hype trailer for Thursday's live broadcast."
+    },
+    {
+      "channel": "youtube",
+      "title": "HUGE The Game Awards 2026 NEW LEAKS and RUMORS!",
+      "url": "https://www.youtube.com/watch?v=a4NTFmkRROM",
+      "author": "GameCross",
+      "published_at": null,
+      "snippet": "Sources- Persona 6 Game Awards Update ..."
+    },
+    {
+      "channel": "youtube",
+      "title": "Charlie Places His Votes For The 2026 Game Awards | MoistCr1TiKaL",
+      "url": "https://www.youtube.com/watch?v=HCdp6gFhplE",
+      "author": "Moist Charlie Clips",
+      "published_at": null,
+      "snippet": "The game awards has been decided [Streamed 12/9/26] You can now watch on Spotify!"
+    },
+    {
+      "channel": "youtube",
+      "title": "The Game Awards 2026 - Big New Leaks & Confirmations... (The Game Awards 2026 Leaks)",
+      "url": "https://www.youtube.com/watch?v=yIT8rTemKFM",
+      "author": "JorRaptor Second Channel",
+      "published_at": null,
+      "snippet": "The Game Awards 2026 leaks & more Subscribe for more gaming news & reactions: https://bit.ly/SubscribeRaptorReact Channel ..."
+    },
+    {
+      "channel": "youtube",
+      "title": "Injustice 3 Leaked Ahead of The Game Awards 2026 - IGN Daily Fix",
+      "url": "https://www.youtube.com/watch?v=kYFBa-nxFUk",
+      "author": "IGN",
+      "published_at": null,
+      "snippet": "In today's Daily Fix: Yet another title has leaked ahead of a possible reveal at The Game Awards 2026. Injustice 3, which has been ..."
+    },
+    {
+      "channel": "reddit",
+      "title": "My Predictions For Major Catagories : r/TheGameAwards",
+      "url": "https://www.reddit.com/r/TheGameAwards/comments/1xkkfsj/my_predictions_for_major_catagories/",
+      "author": "u/GamingCanvas",
+      "published_at": "2026-10-31T20:24:05.000Z",
+      "snippet": "# My Predictions For Major Catagories\n\nPosted by **u/GamingCanvas** in r/TheGameAwards · 0 points · 180 comments · October 31, 2026 at 8:24 PM UTC\n\n...\n\n## Top comments (47 shown of 180 reported)\n\n**u/Saulgoodman_online** · 26 points · October 31, 2026 at 8:32 PM UTC\n> They gotta"
+    },
+    {
+      "channel": "reddit",
+      "title": "Game awards 2026 predictions end of October 2026 : r/TheGameAwards",
+      "url": "https://www.reddit.com/r/TheGameAwards/comments/1xiplh2/game_awards_2026_predictions_end_of_october_2026/",
+      "author": "u/Bryermollink78",
+      "published_at": "2026-10-29T16:59:04.000Z",
+      "snippet": "# Game awards 2026 predictions end of October 2026\n\nPosted by **u/Bryermollink78** in r/TheGameAwards · 4 points · 27 comments · October 29, 2026 at 4:59 PM UTC\n\nGame of the year\n007 first light\nGrand theft auto VI🏆\nFire emblem fortunes weave\nLegend of Zelda ocarina of time\nPhant"
+    },
+    {
+      "channel": "reddit",
+      "title": "GOTY 2026’s Final Nomination Is a Battleground of 8/10 Games : r/TheGameAwards",
+      "url": "https://www.reddit.com/r/TheGameAwards/comments/1wxijvz/goty_2026s_final_nomination_is_a_battleground_of/",
+      "author": "u/LizardWizard_64",
+      "published_at": "2026-10-04T15:33:56.000Z",
+      "snippet": "# GOTY 2026’s Final Nomination Is a Battleground of 8/10 Games\n\nPosted by **u/LizardWizard_64** in r/TheGameAwards · 201 points · 343 comments · October 4, 2026 at 3:33 PM UTC\n\nhttps://www.polygon.com/goty-watch-nominations-metacritic-85-club/\n\n## Top comments (49 shown of 343 re"
+    },
+    {
+      "channel": "reddit",
+      "title": "Why Are People So Against GTA VI Winning Awards? : r/TheGameAwards",
+      "url": "https://www.reddit.com/r/TheGameAwards/comments/1x6v65j/why_are_people_so_against_gta_vi_winning_awards/",
+      "author": "u/Accurate_Document210",
+      "published_at": "2026-10-15T19:30:42.000Z",
+      "snippet": "# Why Are People So Against GTA VI Winning Awards?\n\nPosted by **u/Accurate_Document210** in r/TheGameAwards · 15 points · 304 comments · October 15, 2026 at 7:30 PM UTC\n\nThis is a genuine question that I'd like to hear answers for. Like I keep constantly seeing people be like \"st"
+    },
+    {
+      "channel": "reddit",
+      "title": "Game Awards 2026 confrontation : r/TheGameAwards",
+      "url": "https://www.reddit.com/r/TheGameAwards/comments/1x7kuoh/game_awards_2026_confrontation/",
+      "author": "u/ConfectionOk6199",
+      "published_at": "2026-10-16T16:28:34.000Z",
+      "snippet": "# Game Awards 2026 confrontation\n\nPosted by **u/ConfectionOk6199** in r/TheGameAwards · 0 points · 20 comments · October 16, 2026 at 4:28 PM UTC\n\nSo GTA 6 was confirmed to be eligible for Game of the Year. Yet another robbery for a good Resident Evil game 😭 We all just accepting "
+    },
+    {
+      "channel": "web",
+      "title": "The Game Awards - December 10, 2026",
+      "url": "https://thegameawards.com/",
+      "author": null,
+      "published_at": null,
+      "snippet": "The Game Awards - December 10, 2026\n\n# The Game Awards\n\nDECEMBER 10\n\nPeacock Theater, Los Angeles\n\n## News\n\nInnovation in Accessibility: Nominee Deep Dive\n\n2026 Nominees Announced\n\nTGA Returns December 10, 2026\n\nThe Game Awards 2025 Delivers 171 Million\n\n---"
+    },
+    {
+      "channel": "web",
+      "title": "The Game Awards 2026",
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "author": null,
+      "published_at": "2026-12-03T23:14:14.000Z",
+      "snippet": "| The Game Awards 2026 | |\n| --- | --- |\n| | |\n| Date | December 10, 2026 |\n| Venue | Peacock Theater, Los Angeles |\n| Country | United States |\n| Hosted by | Geoff Keighley |\n| Preshow host | Sydnee Goodman |\n| Highlights | |\n| Most nominations | Grand Theft Auto VI (8) |\n| Webs"
+    },
+    {
+      "channel": "web",
+      "title": "Game Awards 2026 LIVE — latest news, rumors, leaks and how to watch the show | Tom's Guide",
+      "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates",
+      "author": "News By Rory Mellon",
+      "published_at": "2026-12-10T10:30:52.000Z",
+      "snippet": "### How to watch The Game Awards 2026\n\nThe Game Awards 2026 take place today (Thursday, December 10) at 7:30 p.m. ET / 4:30 p.m. PT / 12:30 a.m. GMT. If this year's show follows the usual format, there will be a 30-minute pre-show followed by the main event.\n\nYou can watch along "
+    },
+    {
+      "channel": "web",
+      "title": "2026 Nominees Announced | The Game Awards",
+      "url": "https://thegameawards.com/news/nominees-announced-tuesday-november-17",
+      "author": null,
+      "published_at": "2026-11-13T00:00:00.000Z",
+      "snippet": "2026 Nominees Announced | The Game Awards\n\n# Join the Live Event\n\n7:30P ET / 4:30P PT / 12:30A GMT\n\n---"
+    },
+    {
+      "channel": "web",
+      "title": "TGA Returns December 10, 2026 | The Game Awards",
+      "url": "https://thegameawards.com/news/tga-returns-december-10-2026",
+      "author": null,
+      "published_at": "2026-08-10T00:00:00.000Z",
+      "snippet": "TGA Returns December 10, 2026 | The Game Awards\n\n# Join the Live Event\n\n7:30P ET / 4:30P PT / 12:30A GMT"
+    }
+  ]
+}

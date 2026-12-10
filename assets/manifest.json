@@ -1,0 +1,1771 @@
+{
+  "brand": {
+    "tga26_bg": {
+      "path": "assets/brand/tga26_bg.webp",
+      "dims": [
+        1920,
+        1080
+      ],
+      "bytes": 34146,
+      "kb": 33.3,
+      "rgb_std": 49.11,
+      "source_url": "C:\\Users\\user1\\.gemini\\antigravity\\scratch\\balguldan-tga-2026\\live-kit\\media_kit\\keyart\\TGA26_background.jpg",
+      "fallback_kind": "official"
+    },
+    "tga26_closeup": {
+      "path": "assets/brand/tga26_closeup.webp",
+      "dims": [
+        1920,
+        1080
+      ],
+      "bytes": 113670,
+      "kb": 111.0,
+      "rgb_std": 57.19,
+      "source_url": "C:\\Users\\user1\\.gemini\\antigravity\\scratch\\balguldan-tga-2026\\live-kit\\media_kit\\keyart\\TGA26_closeup_textless.png",
+      "fallback_kind": "official"
+    },
+    "tga_logo_gold": {
+      "path": "assets/brand/tga_logo_gold.svg",
+      "dims": null,
+      "bytes": 3807,
+      "kb": 3.7,
+      "source_url": "C:\\Users\\user1\\.gemini\\antigravity\\scratch\\balguldan-tga-2026\\live-kit\\media_kit\\logopack\\01 LOGOTYPES\\HORIZONTAL\\BAROQUE GOLD\\SVG\\TGA_HORIZONTAL_LOGOTYPE.svg",
+      "fallback_kind": "official"
+    },
+    "tga_logo_white": {
+      "path": "assets/brand/tga_logo_white.svg",
+      "dims": null,
+      "bytes": 3773,
+      "kb": 3.7,
+      "source_url": "C:\\Users\\user1\\.gemini\\antigravity\\scratch\\balguldan-tga-2026\\live-kit\\media_kit\\logopack\\01 LOGOTYPES\\HORIZONTAL\\WHITE\\SVG\\TGA_HORIZONTAL_LOGOTYPE.svg",
+      "fallback_kind": "official"
+    },
+    "tga_symbol_gold": {
+      "path": "assets/brand/tga_symbol_gold.svg",
+      "dims": null,
+      "bytes": 666,
+      "kb": 0.7,
+      "source_url": "C:\\Users\\user1\\.gemini\\antigravity\\scratch\\balguldan-tga-2026\\live-kit\\media_kit\\logopack\\02 SYMBOL\\BAROQUE GOLD\\SVG\\TGA_SYMBOL.svg",
+      "fallback_kind": "official"
+    },
+    "tga_symbol_white": {
+      "path": "assets/brand/tga_symbol_white.svg",
+      "dims": null,
+      "bytes": 658,
+      "kb": 0.6,
+      "source_url": "C:\\Users\\user1\\.gemini\\antigravity\\scratch\\balguldan-tga-2026\\live-kit\\media_kit\\logopack\\02 SYMBOL\\WHITE\\SVG\\TGA_SYMBOL.svg",
+      "fallback_kind": "official"
+    }
+  },
+  "fonts": {
+    "Paperlogy-700.woff2": {
+      "path": "assets/fonts/Paperlogy-700.woff2",
+      "bytes": 142016,
+      "kb": 138.7
+    },
+    "Paperlogy-800.woff2": {
+      "path": "assets/fonts/Paperlogy-800.woff2",
+      "bytes": 137076,
+      "kb": 133.9
+    },
+    "SUIT-500.woff2": {
+      "path": "assets/fonts/SUIT-500.woff2",
+      "bytes": 163700,
+      "kb": 159.9
+    },
+    "SUIT-700.woff2": {
+      "path": "assets/fonts/SUIT-700.woff2",
+      "bytes": 164620,
+      "kb": 160.8
+    }
+  },
+  "heroes": {
+    "gta6": {
+      "path": "assets/heroes/gta6.webp",
+      "dims": [
+        860,
+        484
+      ],
+      "bytes": 45934,
+      "kb": 44.9,
+      "rgb_std": 59.1,
+      "source_url": "https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_With_Logos_landscape.04l3xybfa4~6m.jpg",
+      "fallback_kind": "official"
+    },
+    "gta6_clean": {
+      "path": "assets/heroes/gta6_clean.webp",
+      "dims": [
+        860,
+        452
+      ],
+      "bytes": 69718,
+      "kb": 68.1,
+      "rgb_std": 75.33,
+      "source_url": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg",
+      "fallback_kind": "official"
+    },
+    "re_requiem": {
+      "path": "assets/heroes/re_requiem.webp",
+      "dims": [
+        860,
+        278
+      ],
+      "bytes": 14728,
+      "kb": 14.4,
+      "rgb_std": 81.98,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "control_resonant": {
+      "path": "assets/heroes/control_resonant.webp",
+      "dims": [
+        860,
+        484
+      ],
+      "bytes": 24256,
+      "kb": 23.7,
+      "rgb_std": 42.01,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.1920x1080.jpg?t=1796906878",
+      "fallback_kind": "official"
+    },
+    "pbz": {
+      "path": "assets/heroes/pbz.webp",
+      "dims": [
+        860,
+        484
+      ],
+      "bytes": 38930,
+      "kb": 38.0,
+      "rgb_std": 72.01,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg?t=1793261976",
+      "fallback_kind": "official"
+    },
+    "zelda_oot_kr": {
+      "path": "assets/heroes/zelda_oot_kr.webp",
+      "dims": [
+        860,
+        484
+      ],
+      "bytes": 54918,
+      "kb": 53.6,
+      "rgb_std": 68.24,
+      "source_url": "https://store.nintendo.co.kr/media/wysiwyg/okarina.jpg",
+      "fallback_kind": "official"
+    },
+    "007": {
+      "path": "assets/heroes/007.webp",
+      "dims": [
+        860,
+        278
+      ],
+      "bytes": 13310,
+      "kb": 13.0,
+      "rgb_std": 67.48,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "nakwon": {
+      "path": "assets/heroes/nakwon.webp",
+      "dims": [
+        616,
+        353
+      ],
+      "bytes": 23170,
+      "kb": 22.6,
+      "rgb_std": 56.77,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582960/capsule_616x353.jpg",
+      "fallback_kind": "official"
+    },
+    "spyro": {
+      "path": "assets/heroes/spyro.webp",
+      "dims": [
+        720,
+        405
+      ],
+      "bytes": 13594,
+      "kb": 13.3,
+      "rgb_std": 53.76,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/c2f01ae620da0b92428147311597831fe663e0a3/ss_c2f01ae620da0b92428147311597831fe663e0a3.1920x1080.jpg?t=1781623703",
+      "fallback_kind": "official"
+    },
+    "re_veronica_kr": {
+      "path": "assets/heroes/re_veronica_kr.webp",
+      "dims": [
+        720,
+        405
+      ],
+      "bytes": 12510,
+      "kb": 12.2,
+      "rgb_std": 53.72,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/5f574a15cb682397b7a03ff06a09969e65201c9d/ss_5f574a15cb682397b7a03ff06a09969e65201c9d.1920x1080.jpg?t=1780990195",
+      "fallback_kind": "official"
+    },
+    "judas": {
+      "path": "assets/heroes/judas.webp",
+      "dims": [
+        720,
+        232
+      ],
+      "bytes": 22938,
+      "kb": 22.4,
+      "rgb_std": 64.39,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388860/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "vindictus": {
+      "path": "assets/heroes/vindictus.webp",
+      "dims": [
+        616,
+        353
+      ],
+      "bytes": 36828,
+      "kb": 36.0,
+      "rgb_std": 75.85,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2814860/capsule_616x353.jpg",
+      "fallback_kind": "official"
+    },
+    "persona6": {
+      "path": "assets/heroes/persona6.webp",
+      "dims": [
+        720,
+        405
+      ],
+      "bytes": 15102,
+      "kb": 14.7,
+      "rgb_std": 29.31,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649560/fa8bb6afc8e8c1a20b55e4b53d26a246b42939b0/ss_fa8bb6afc8e8c1a20b55e4b53d26a246b42939b0.1920x1080.jpg?t=1796685783",
+      "fallback_kind": "official"
+    },
+    "crimson_desert": {
+      "path": "assets/heroes/crimson_desert.webp",
+      "dims": [
+        800,
+        258
+      ],
+      "bytes": 15986,
+      "kb": 15.6,
+      "rgb_std": 71.44,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "fire_emblem_kr": {
+      "path": "assets/heroes/fire_emblem_kr.webp",
+      "dims": [
+        720,
+        405
+      ],
+      "bytes": 57962,
+      "kb": 56.6,
+      "rgb_std": 68.73,
+      "source_url": "https://store.nintendo.co.kr/media/wysiwyg/fire_emblem.jpg",
+      "fallback_kind": "official"
+    },
+    "witcher4_kr": {
+      "path": "assets/heroes/witcher4_kr.webp",
+      "dims": [
+        800,
+        420
+      ],
+      "bytes": 30564,
+      "kb": 29.8,
+      "rgb_std": 75.14,
+      "source_url": "https://public.cdn.cdpr.app/thewitcher/website/home/og-image/ko.png",
+      "fallback_kind": "official"
+    },
+    "big_walk": {
+      "path": "assets/heroes/big_walk.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 16854,
+      "kb": 16.5,
+      "rgb_std": 51.69,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "pragmata": {
+      "path": "assets/heroes/pragmata.webp",
+      "dims": [
+        700,
+        226
+      ],
+      "bytes": 13878,
+      "kb": 13.6,
+      "rgb_std": 99.39,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "ace_combat_8": {
+      "path": "assets/heroes/ace_combat_8.webp",
+      "dims": [
+        700,
+        394
+      ],
+      "bytes": 21908,
+      "kb": 21.4,
+      "rgb_std": 72.23,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.1920x1080.jpg?t=1796699261",
+      "fallback_kind": "official"
+    },
+    "kh4": {
+      "path": "assets/heroes/kh4.webp",
+      "dims": [
+        720,
+        405
+      ],
+      "bytes": 12356,
+      "kb": 12.1,
+      "rgb_std": 73.41,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/349b1a66c53303705d2271c44c8c91644ad6be58/ss_349b1a66c53303705d2271c44c8c91644ad6be58.1920x1080.jpg?t=1788158325",
+      "fallback_kind": "official"
+    },
+    "simpsons_hitrun": {
+      "path": "assets/heroes/simpsons_hitrun.webp",
+      "dims": [
+        680,
+        425
+      ],
+      "bytes": 36542,
+      "kb": 35.7,
+      "rgb_std": 91.37,
+      "source_url": "https://static.wikia.nocookie.net/simpsons/images/8/83/HitandRun.jpg/revision/latest",
+      "fallback_kind": "franchise_official"
+    },
+    "marvel_rivals": {
+      "path": "assets/heroes/marvel_rivals.webp",
+      "dims": [
+        700,
+        226
+      ],
+      "bytes": 18242,
+      "kb": 17.8,
+      "rgb_std": 62.89,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "injustice3": {
+      "path": "assets/heroes/injustice3.webp",
+      "dims": [
+        616,
+        353
+      ],
+      "bytes": 20822,
+      "kb": 20.3,
+      "rgb_std": 48.02,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/capsule_616x353.jpg",
+      "fallback_kind": "franchise_official"
+    },
+    "b4b2": {
+      "path": "assets/heroes/b4b2.webp",
+      "dims": [
+        616,
+        353
+      ],
+      "bytes": 25484,
+      "kb": 24.9,
+      "rgb_std": 42.03,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/924970/capsule_616x353.jpg",
+      "fallback_kind": "franchise_official"
+    },
+    "bioshock": {
+      "path": "assets/heroes/bioshock.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 16312,
+      "kb": 15.9,
+      "rgb_std": 42.63,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/409710/library_hero_2x.jpg",
+      "fallback_kind": "franchise_official"
+    },
+    "jedi3": {
+      "path": "assets/heroes/jedi3.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 18024,
+      "kb": 17.6,
+      "rgb_std": 47.78,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/library_hero_2x.jpg",
+      "fallback_kind": "franchise_official"
+    },
+    "divinity": {
+      "path": "assets/heroes/divinity.webp",
+      "dims": [
+        616,
+        353
+      ],
+      "bytes": 35154,
+      "kb": 34.3,
+      "rgb_std": 77.57,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/435150/capsule_616x353.jpg",
+      "fallback_kind": "franchise_official"
+    },
+    "ghostlights": {
+      "path": "assets/heroes/ghostlights.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 17570,
+      "kb": 17.2,
+      "rgb_std": 66.12,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/library_hero_2x.jpg",
+      "fallback_kind": "franchise_official"
+    },
+    "valorant": {
+      "path": "assets/heroes/valorant.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 15068,
+      "kb": 14.7,
+      "rgb_std": 52.21,
+      "source_url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d6f9abc307f2b222d0e8c9ea8b48361957b76e5d-1920x1080.jpg",
+      "fallback_kind": "official"
+    },
+    "atomic_cube": {
+      "path": "assets/heroes/atomic_cube.webp",
+      "dims": [
+        700,
+        226
+      ],
+      "bytes": 23650,
+      "kb": 23.1,
+      "rgb_std": 68.77,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3230430/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "exodus": {
+      "path": "assets/heroes/exodus.webp",
+      "dims": [
+        700,
+        226
+      ],
+      "bytes": 21068,
+      "kb": 20.6,
+      "rgb_std": 54.03,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3230960/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "guilty_gear": {
+      "path": "assets/heroes/guilty_gear.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 12962,
+      "kb": 12.7,
+      "rgb_std": 66.9,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384160/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "warframe": {
+      "path": "assets/heroes/warframe.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 20696,
+      "kb": 20.2,
+      "rgb_std": 51.44,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "tomb_raider": {
+      "path": "assets/heroes/tomb_raider.webp",
+      "dims": [
+        700,
+        394
+      ],
+      "bytes": 37340,
+      "kb": 36.5,
+      "rgb_std": 36.77,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/53ebb702379303bc89a71106d74650a8ce8c5411/ss_53ebb702379303bc89a71106d74650a8ce8c5411.1920x1080.jpg?t=1793725823",
+      "fallback_kind": "official"
+    },
+    "od_knock": {
+      "path": "assets/heroes/od_knock.webp",
+      "dims": [
+        720,
+        405
+      ],
+      "bytes": 13454,
+      "kb": 13.1,
+      "rgb_std": 67.62,
+      "source_url": "https://i.ytimg.com/vi/eHCqxLtwy5g/maxresdefault.jpg",
+      "fallback_kind": "official"
+    },
+    "kotor": {
+      "path": "assets/heroes/kotor.webp",
+      "dims": [
+        720,
+        405
+      ],
+      "bytes": 14330,
+      "kb": 14.0,
+      "rgb_std": 54.63,
+      "source_url": "https://i.ytimg.com/vi/aw9RaACjZmM/maxresdefault.jpg",
+      "fallback_kind": "official"
+    },
+    "wolverine": {
+      "path": "assets/heroes/wolverine.webp",
+      "dims": [
+        680,
+        680
+      ],
+      "bytes": 49408,
+      "kb": 48.2,
+      "rgb_std": 85.24,
+      "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2215/a69481c5fa50fe19f42896d84fb7cbf37ab8646801a93322.png",
+      "fallback_kind": "official"
+    },
+    "dawnwalker": {
+      "path": "assets/heroes/dawnwalker.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 14554,
+      "kb": 14.2,
+      "rgb_std": 61.94,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751260/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "mouse_pi": {
+      "path": "assets/heroes/mouse_pi.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 13250,
+      "kb": 12.9,
+      "rgb_std": 50.58,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "mixtape": {
+      "path": "assets/heroes/mixtape.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 13266,
+      "kb": 13.0,
+      "rgb_std": 51.5,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "saros": {
+      "path": "assets/heroes/saros.webp",
+      "dims": [
+        680,
+        680
+      ],
+      "bytes": 25494,
+      "kb": 24.9,
+      "rgb_std": 49.84,
+      "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/78549217df5077bea107700e077d04be6a9a4b0dfbcd821a.png",
+      "fallback_kind": "official"
+    },
+    "gears_eday": {
+      "path": "assets/heroes/gears_eday.webp",
+      "dims": [
+        616,
+        353
+      ],
+      "bytes": 17884,
+      "kb": 17.5,
+      "rgb_std": 48.44,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/capsule_616x353.jpg",
+      "fallback_kind": "official"
+    },
+    "onimusha": {
+      "path": "assets/heroes/onimusha.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 15536,
+      "kb": 15.2,
+      "rgb_std": 37.76,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "trails_2nd_kr": {
+      "path": "assets/heroes/trails_2nd_kr.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 34204,
+      "kb": 33.4,
+      "rgb_std": 78.57,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/fc46102e8b399d52316625f9be195e9cbe33d39f/ss_fc46102e8b399d52316625f9be195e9cbe33d39f.1920x1080.jpg?t=1790979567",
+      "fallback_kind": "official"
+    },
+    "mhs3": {
+      "path": "assets/heroes/mhs3.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 22670,
+      "kb": 22.1,
+      "rgb_std": 55.72,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2852190/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "ff_resonance": {
+      "path": "assets/heroes/ff_resonance.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 18458,
+      "kb": 18.0,
+      "rgb_std": 72.12,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/c9e0d9f5cd2a7102098d5967046a90c4181de601/ss_c9e0d9f5cd2a7102098d5967046a90c4181de601.1920x1080.jpg?t=1796385715",
+      "fallback_kind": "official"
+    },
+    "2xko": {
+      "path": "assets/heroes/2xko.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 43154,
+      "kb": 42.1,
+      "rgb_std": 75.12,
+      "source_url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/957f07bc2f6f4ccd8fb330ea87bbf4141428ba42-1920x1080.jpg",
+      "fallback_kind": "official"
+    },
+    "marvel_tokon": {
+      "path": "assets/heroes/marvel_tokon.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 16134,
+      "kb": 15.8,
+      "rgb_std": 47.83,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3787240/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "invincible_vs": {
+      "path": "assets/heroes/invincible_vs.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 12634,
+      "kb": 12.3,
+      "rgb_std": 57.68,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2353060/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "slay_spire_2": {
+      "path": "assets/heroes/slay_spire_2.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 28176,
+      "kb": 27.5,
+      "rgb_std": 56.92,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "mewgenics": {
+      "path": "assets/heroes/mewgenics.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 12832,
+      "kb": 12.5,
+      "rgb_std": 55.66,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "starwars_zero": {
+      "path": "assets/heroes/starwars_zero.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 19156,
+      "kb": 18.7,
+      "rgb_std": 29.78,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2075800/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "forza_horizon_6": {
+      "path": "assets/heroes/forza_horizon_6.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 13840,
+      "kb": 13.5,
+      "rgb_std": 68.66,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "switch_sports_resort": {
+      "path": "assets/heroes/switch_sports_resort.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 26222,
+      "kb": 25.6,
+      "rgb_std": 71.54,
+      "source_url": "https://store.nintendo.co.kr/media/catalog/product/cache/69fca11704444074de0ecc4f2e43f422/a/7/a724203a76247a1771dfa77e3e9cc792badbd7122d711c05daa5d27429efdd5c_1.jpg",
+      "fallback_kind": "official"
+    },
+    "ea_fc_27": {
+      "path": "assets/heroes/ea_fc_27.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 20100,
+      "kb": 19.6,
+      "rgb_std": 59.44,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.1920x1080.jpg?t=1796407205",
+      "fallback_kind": "official"
+    },
+    "mina_hollower": {
+      "path": "assets/heroes/mina_hollower.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 21320,
+      "kb": 20.8,
+      "rgb_std": 66.56,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875580/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "replaced": {
+      "path": "assets/heroes/replaced.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 15506,
+      "kb": 15.1,
+      "rgb_std": 37.54,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1663850/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "esoteric_ebb": {
+      "path": "assets/heroes/esoteric_ebb.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 31258,
+      "kb": 30.5,
+      "rgb_std": 62.14,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2057760/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "yoshi_book": {
+      "path": "assets/heroes/yoshi_book.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 35266,
+      "kb": 34.4,
+      "rgb_std": 51.05,
+      "source_url": "https://store.nintendo.co.kr/media/catalog/product/cache/69fca11704444074de0ecc4f2e43f422/e/5/e51d5f3c6b5a7da18be07790db67ea3e2ddc227a112f51e2da382a528edf001a.jpg",
+      "fallback_kind": "official"
+    },
+    "rhythm_heaven": {
+      "path": "assets/heroes/rhythm_heaven.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 47164,
+      "kb": 46.1,
+      "rgb_std": 101.64,
+      "source_url": "https://store.nintendo.co.kr/media/catalog/product/cache/69fca11704444074de0ecc4f2e43f422/1/9/19e6dd3c680a3e9b136cb03bf11595dfcf6933cb2ce4ba1624d851cd4c2c9782_1.jpg",
+      "fallback_kind": "official"
+    },
+    "into_radius_2": {
+      "path": "assets/heroes/into_radius_2.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 13316,
+      "kb": 13.0,
+      "rgb_std": 30.27,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2307350/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "thief_vr": {
+      "path": "assets/heroes/thief_vr.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 15740,
+      "kb": 15.4,
+      "rgb_std": 64.52,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2800080/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "create_aeronautics": {
+      "path": "assets/heroes/create_aeronautics.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 27666,
+      "kb": 27.0,
+      "rgb_std": 70.19,
+      "source_url": "https://i.ytimg.com/vi/SO8tpWfZjGk/maxresdefault.jpg",
+      "fallback_kind": "official"
+    },
+    "nopixel": {
+      "path": "assets/heroes/nopixel.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 35698,
+      "kb": 34.9,
+      "rgb_std": 70.35,
+      "source_url": "https://www.nopixel.net/api/media/file/GTARP_NoPixel_Keyart_16x9.webp",
+      "fallback_kind": "official"
+    },
+    "yeonun_kr": {
+      "path": "assets/heroes/yeonun_kr.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 17378,
+      "kb": 17.0,
+      "rgb_std": 30.39,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "endfield": {
+      "path": "assets/heroes/endfield.webp",
+      "dims": [
+        700,
+        394
+      ],
+      "bytes": 28452,
+      "kb": 27.8,
+      "rgb_std": 70.86,
+      "source_url": "https://web-static.hg-cdn.com/upload/image/20261124/963ff6adbd68b9c046b56c555e6b75c6.jpg",
+      "fallback_kind": "official"
+    },
+    "arc_raiders": {
+      "path": "assets/heroes/arc_raiders.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 13956,
+      "kb": 13.6,
+      "rgb_std": 52.83,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1808500/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "witcher3": {
+      "path": "assets/heroes/witcher3.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 16218,
+      "kb": 15.8,
+      "rgb_std": 69.09,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "helldivers2": {
+      "path": "assets/heroes/helldivers2.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 15210,
+      "kb": 14.9,
+      "rgb_std": 51.97,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "fallout_s2": {
+      "path": "assets/heroes/fallout_s2.webp",
+      "dims": [
+        640,
+        400
+      ],
+      "bytes": 33454,
+      "kb": 32.7,
+      "rgb_std": 56.81,
+      "source_url": "https://static.tvmaze.com/uploads/images/original_untouched/599/1499142.jpg",
+      "fallback_kind": "official"
+    },
+    "edgerunners_s2": {
+      "path": "assets/heroes/edgerunners_s2.webp",
+      "dims": [
+        640,
+        400
+      ],
+      "bytes": 37098,
+      "kb": 36.2,
+      "rgb_std": 77.55,
+      "source_url": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246519.jpg",
+      "fallback_kind": "official"
+    },
+    "mario_galaxy": {
+      "path": "assets/heroes/mario_galaxy.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 39168,
+      "kb": 38.2,
+      "rgb_std": 77.67,
+      "source_url": "https://i.ytimg.com/vi/GuCejewteF8/maxresdefault.jpg",
+      "fallback_kind": "official"
+    },
+    "marathon": {
+      "path": "assets/heroes/marathon.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 13684,
+      "kb": 13.4,
+      "rgb_std": 66.36,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "wuthering_waves": {
+      "path": "assets/heroes/wuthering_waves.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 33752,
+      "kb": 33.0,
+      "rgb_std": 66.68,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/library_hero_2x.jpg",
+      "fallback_kind": "official"
+    },
+    "halflife": {
+      "path": "assets/heroes/halflife.webp",
+      "dims": [
+        680,
+        220
+      ],
+      "bytes": 12702,
+      "kb": 12.4,
+      "rgb_std": 58.56,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/220/library_hero_2x.jpg",
+      "fallback_kind": "franchise_official"
+    },
+    "life_is_strange": {
+      "path": "assets/heroes/life_is_strange.webp",
+      "dims": [
+        680,
+        382
+      ],
+      "bytes": 16918,
+      "kb": 16.5,
+      "rgb_std": 40.05,
+      "source_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2624870/199b89bfa0ad61293e0a059c4a1e8259c5d23438/ss_199b89bfa0ad61293e0a059c4a1e8259c5d23438.1920x1080.jpg?t=1796388068",
+      "fallback_kind": "official"
+    }
+  },
+  "logos": {
+    "gta6": {
+      "path": "assets/logos/gta6.png",
+      "kr": false,
+      "dims": [
+        207,
+        160
+      ],
+      "bytes": 7383,
+      "kb": 7.2,
+      "lum": 145.0,
+      "plate": "dark",
+      "source_url": "https://www.rockstargames.com/VI/_next/static/media/poster_logo.0m-7c805zusl7.png",
+      "fallback_kind": "official"
+    },
+    "re_requiem_kr": {
+      "path": "assets/logos/re_requiem_kr.png",
+      "kr": true,
+      "dims": [
+        321,
+        160
+      ],
+      "bytes": 10295,
+      "kb": 10.1,
+      "lum": 42.0,
+      "plate": "light",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/eb72437e3189209b84923e7b53f4fdec1b79fc72/logo_koreana_2x.png",
+      "fallback_kind": "official"
+    },
+    "control_resonant": {
+      "path": "assets/logos/control_resonant.png",
+      "kr": false,
+      "dims": [
+        440,
+        154
+      ],
+      "bytes": 6379,
+      "kb": 6.2,
+      "lum": 255.0,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/bc80bd016dcccc3c2aa250f40300f711cd2cdbc3/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "pbz": {
+      "path": "assets/logos/pbz.png",
+      "kr": false,
+      "dims": [
+        440,
+        32
+      ],
+      "bytes": 2747,
+      "kb": 2.7,
+      "lum": 255.0,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/31e7af85afd14d7c0881a565b5b205af5b87a81c/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "007_kr": {
+      "path": "assets/logos/007_kr.png",
+      "kr": true,
+      "dims": [
+        440,
+        102
+      ],
+      "bytes": 4644,
+      "kb": 4.5,
+      "lum": 247.3,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/2af324b14b556bc589b3dd9124d8ab6cd2529e26/logo_koreana_2x.png",
+      "fallback_kind": "official"
+    },
+    "crimson_desert_kr": {
+      "path": "assets/logos/crimson_desert_kr.png",
+      "kr": true,
+      "dims": [
+        409,
+        160
+      ],
+      "bytes": 12863,
+      "kb": 12.6,
+      "lum": 136.9,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/9a952c508ccf850001abbc78fb5b358961ff3a80/logo_koreana_2x.png",
+      "fallback_kind": "official"
+    },
+    "pragmata": {
+      "path": "assets/logos/pragmata.png",
+      "kr": false,
+      "dims": [
+        440,
+        54
+      ],
+      "bytes": 6871,
+      "kb": 6.7,
+      "lum": 127.6,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/405574ce52d96aaad729fa0fe926db98078e8efb/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "trails_2nd_kr": {
+      "path": "assets/logos/trails_2nd_kr.png",
+      "kr": true,
+      "dims": [
+        440,
+        141
+      ],
+      "bytes": 16532,
+      "kb": 16.1,
+      "lum": 145.0,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4225980/f17457febff89e99c93e1afdd0cf272904f52ff3/logo_koreana_2x.png",
+      "fallback_kind": "official"
+    },
+    "yeonun_kr": {
+      "path": "assets/logos/yeonun_kr.png",
+      "kr": true,
+      "dims": [
+        433,
+        160
+      ],
+      "bytes": 12741,
+      "kb": 12.4,
+      "lum": 178.8,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/50f6f39e38d4589a52fee63e15b3c28160745adc/logo_koreana_2x.png",
+      "fallback_kind": "official"
+    },
+    "gears_eday": {
+      "path": "assets/logos/gears_eday.png",
+      "kr": false,
+      "dims": [
+        440,
+        131
+      ],
+      "bytes": 10225,
+      "kb": 10.0,
+      "lum": 72.1,
+      "plate": "light",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/3345984f772e14dc90a3f46f508f23437b1038c0/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "onimusha": {
+      "path": "assets/logos/onimusha.png",
+      "kr": false,
+      "dims": [
+        310,
+        160
+      ],
+      "bytes": 16759,
+      "kb": 16.4,
+      "lum": 103.5,
+      "plate": "light",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/b67dd8218970ed7fc90ae774bbfe47c237ceaccc/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "ace_combat_8": {
+      "path": "assets/logos/ace_combat_8.png",
+      "kr": false,
+      "dims": [
+        440,
+        65
+      ],
+      "bytes": 4642,
+      "kb": 4.5,
+      "lum": 255.0,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/0756fedce4a2a5272ef1957a63972554a206e314/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "mhs3": {
+      "path": "assets/logos/mhs3.png",
+      "kr": false,
+      "dims": [
+        315,
+        160
+      ],
+      "bytes": 15285,
+      "kb": 14.9,
+      "lum": 204.9,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2852190/3b8055f52cea05cd38facf2c1a278cfed3a67edb/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "endfield": {
+      "path": "assets/logos/endfield.png",
+      "kr": false,
+      "dims": [
+        440,
+        95
+      ],
+      "bytes": 12966,
+      "kb": 12.7,
+      "lum": 161.0,
+      "plate": "dark",
+      "source_url": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/title.70f57a1c.png",
+      "fallback_kind": "official"
+    },
+    "wolverine": {
+      "path": "assets/logos/wolverine.png",
+      "kr": false,
+      "dims": [
+        160,
+        160
+      ],
+      "bytes": 13221,
+      "kb": 12.9,
+      "lum": 139.0,
+      "plate": "dark",
+      "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2716/dd6019ceff89c7547dad9382fb11d8256301f6f3af4a7e8a.png",
+      "fallback_kind": "official"
+    },
+    "kotor": {
+      "path": "assets/logos/kotor.png",
+      "kr": false,
+      "dims": [
+        340,
+        160
+      ],
+      "bytes": 17005,
+      "kb": 16.6,
+      "lum": 109.9,
+      "plate": "light",
+      "source_url": "https://upload.wikimedia.org/wikipedia/fr/8/88/Star_Wars_Knights_of_the_Old_Republic_Remake_Logo.png",
+      "fallback_kind": "official"
+    },
+    "witcher4_kr": {
+      "path": "assets/logos/witcher4_kr.png",
+      "kr": true,
+      "dims": [
+        440,
+        140
+      ],
+      "bytes": 15835,
+      "kb": 15.5,
+      "lum": 89.4,
+      "plate": "light",
+      "source_url": "https://public.cdn.cdpr.app/thewitcher/website/build/3089344972-9cec29fb/_next/static/media/logo-top-ko.0cnt_f68x6kv6.png",
+      "fallback_kind": "official"
+    },
+    "re_veronica_kr": {
+      "path": "assets/logos/re_veronica_kr.png",
+      "kr": true,
+      "dims": [
+        334,
+        160
+      ],
+      "bytes": 9520,
+      "kb": 9.3,
+      "lum": 244.5,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4824610/c22c9fdd65da735cb103dff80989cffb3e76ad91/logo_koreana_2x.png",
+      "fallback_kind": "official"
+    },
+    "persona6": {
+      "path": "assets/logos/persona6.png",
+      "kr": false,
+      "dims": [
+        200,
+        160
+      ],
+      "bytes": 4260,
+      "kb": 4.2,
+      "lum": 255.0,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2649560/4bec9a1a77cb852ed7737929e421489696a3c3df/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "spyro": {
+      "path": "assets/logos/spyro.png",
+      "kr": false,
+      "dims": [
+        362,
+        160
+      ],
+      "bytes": 20050,
+      "kb": 19.6,
+      "lum": 112.9,
+      "plate": "light",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4245560/3fdaf2c4a7653e675d6536b41148969ea693154b/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "atomic_cube": {
+      "path": "assets/logos/atomic_cube.png",
+      "kr": false,
+      "dims": [
+        312,
+        160
+      ],
+      "bytes": 12523,
+      "kb": 12.2,
+      "lum": 161.4,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3230430/beff0755822d36df44f23d2a0d0d7cd3e4477173/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "gta6_vi": {
+      "path": "assets/logos/gta6_vi.svg",
+      "kr": false,
+      "dims": null,
+      "bytes": 42172,
+      "kb": 41.2,
+      "lum": 107.0,
+      "plate": "light",
+      "source_url": "local:gta6_vi.svg",
+      "fallback_kind": "official"
+    },
+    "2xko": {
+      "path": "assets/logos/2xko.svg",
+      "kr": false,
+      "dims": null,
+      "bytes": 1844,
+      "kb": 1.8,
+      "lum": 49.0,
+      "plate": "light",
+      "source_url": "local:2xko.svg",
+      "fallback_kind": "official"
+    },
+    "halflife": {
+      "path": "assets/logos/halflife.svg",
+      "kr": false,
+      "dims": null,
+      "bytes": 958,
+      "kb": 0.9,
+      "lum": 148.6,
+      "plate": "dark",
+      "source_url": "local:halflife.svg",
+      "fallback_kind": "franchise_official"
+    },
+    "zelda_oot": {
+      "path": "assets/logos/zelda_oot.png",
+      "kr": false,
+      "dims": [
+        156,
+        160
+      ],
+      "bytes": 11758,
+      "kb": 11.5,
+      "lum": 83.7,
+      "plate": "light",
+      "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/a/aa/OoT_English_Logo.png/revision/latest",
+      "fallback_kind": "official"
+    },
+    "kh4": {
+      "path": "assets/logos/kh4.png",
+      "kr": false,
+      "dims": [
+        244,
+        160
+      ],
+      "bytes": 4376,
+      "kb": 4.3,
+      "lum": 12.9,
+      "plate": "light",
+      "source_url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Kingdom_Hearts_IV_logo.png",
+      "fallback_kind": "official"
+    },
+    "simpsons_hitrun": {
+      "path": "assets/logos/simpsons_hitrun.png",
+      "kr": false,
+      "dims": [
+        366,
+        160
+      ],
+      "bytes": 10807,
+      "kb": 10.6,
+      "lum": 141.4,
+      "plate": "dark",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/The_Simpsons_yellow_logo.svg/500px-The_Simpsons_yellow_logo.svg.png",
+      "fallback_kind": "franchise_official"
+    },
+    "marvel_rivals": {
+      "path": "assets/logos/marvel_rivals.png",
+      "kr": true,
+      "dims": [
+        422,
+        160
+      ],
+      "bytes": 6289,
+      "kb": 6.1,
+      "lum": 247.6,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "injustice3": {
+      "path": "assets/logos/injustice3.png",
+      "kr": false,
+      "dims": [
+        340,
+        38
+      ],
+      "bytes": 2277,
+      "kb": 2.2,
+      "lum": 255.0,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/627270/logo.png",
+      "fallback_kind": "franchise_official"
+    },
+    "nakwon": {
+      "path": "assets/logos/nakwon.png",
+      "kr": true,
+      "dims": [
+        440,
+        155
+      ],
+      "bytes": 21074,
+      "kb": 20.6,
+      "lum": 115.0,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582960/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "vindictus": {
+      "path": "assets/logos/vindictus.png",
+      "kr": true,
+      "dims": [
+        440,
+        125
+      ],
+      "bytes": 11823,
+      "kb": 11.5,
+      "lum": 102.3,
+      "plate": "light",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2814860/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "judas": {
+      "path": "assets/logos/judas.png",
+      "kr": false,
+      "dims": [
+        440,
+        104
+      ],
+      "bytes": 11568,
+      "kb": 11.3,
+      "lum": 187.9,
+      "plate": "dark",
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388860/logo_2x.png",
+      "fallback_kind": "official"
+    },
+    "tomb_raider": {
+      "path": "assets/logos/tomb_raider.png",
+      "kr": false,
+      "dims": [
+        322,
+        149
+      ],
+      "bytes": 6108,
+      "kb": 6.0,
+      "lum": 176.9,
+      "plate": "dark",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Tomb_Raider_Logo_2022.svg/500px-Tomb_Raider_Logo_2022.svg.png",
+      "fallback_kind": "official"
+    },
+    "geng": {
+      "path": "assets/logos/geng.svg",
+      "kr": false,
+      "dims": null,
+      "bytes": 5498,
+      "kb": 5.4,
+      "lum": 46.0,
+      "plate": "light",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Gen.G_Logo.svg",
+      "fallback_kind": "official"
+    },
+    "vitality": {
+      "path": "assets/logos/vitality.svg",
+      "kr": false,
+      "dims": null,
+      "bytes": 1731,
+      "kb": 1.7,
+      "lum": 0.0,
+      "plate": "light",
+      "source_url": "https://upload.wikimedia.org/wikipedia/en/4/49/Team_Vitality_logo.svg",
+      "fallback_kind": "official"
+    },
+    "spirit": {
+      "path": "assets/logos/spirit.svg",
+      "kr": false,
+      "dims": null,
+      "bytes": 1370,
+      "kb": 1.3,
+      "lum": 0.0,
+      "plate": "light",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Team_Spirit_new_em.svg",
+      "fallback_kind": "official"
+    }
+  },
+  "portraits": {
+    "keighley": {
+      "path": "assets/portraits/keighley.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 10412,
+      "kb": 10.2,
+      "rgb_std": 61.9,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Geoff_Keighley_-_19th_Annual_Game_Developers_Choice_Awards_%28D5X_8647%29_%28cropped%29.jpg",
+      "fallback_kind": "official"
+    },
+    "goodman": {
+      "path": "assets/portraits/goodman.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 8166,
+      "kb": 8.0,
+      "rgb_std": 64.91,
+      "source_url": "https://static.wixstatic.com/media/eaae4a_40a1c47b50e74290847901876937b424~mv2.jpg/v1/fill/w_1080,h_720,al_c/eaae4a_40a1c47b50e74290847901876937b424~mv2.jpg",
+      "fallback_kind": "official"
+    },
+    "broche": {
+      "path": "assets/portraits/broche.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 6426,
+      "kb": 6.3,
+      "rgb_std": 38.89,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Guillaume_Broche_%E2%80%93_The_Game_Awards_2025_%281%29.jpg",
+      "fallback_kind": "official"
+    },
+    "justice": {
+      "path": "assets/portraits/justice.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 7828,
+      "kb": 7.6,
+      "rgb_std": 35.45,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg/500px-RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg",
+      "fallback_kind": "official"
+    },
+    "schafer": {
+      "path": "assets/portraits/schafer.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 15904,
+      "kb": 15.5,
+      "rgb_std": 87.28,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Hunter_Schafer-64188.jpg/500px-Hunter_Schafer-64188.jpg",
+      "fallback_kind": "official"
+    },
+    "lillis": {
+      "path": "assets/portraits/lillis.webp",
+      "dims": [
+        243,
+        243
+      ],
+      "bytes": 6628,
+      "kb": 6.5,
+      "rgb_std": 72.26,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sophia_lillis_nancy_drew_2019_2.png",
+      "fallback_kind": "official"
+    },
+    "donnie_yen": {
+      "path": "assets/portraits/donnie_yen.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 9024,
+      "kb": 8.8,
+      "rgb_std": 84.23,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Donnie_Yen_20250323.jpg",
+      "fallback_kind": "official"
+    },
+    "casey_hudson": {
+      "path": "assets/portraits/casey_hudson.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 4140,
+      "kb": 4.0,
+      "rgb_std": 40.37,
+      "source_url": "https://static.wikia.nocookie.net/starwars/images/c/ce/Casey-Hudson.jpg/revision/latest",
+      "fallback_kind": "official"
+    },
+    "manny_perez": {
+      "path": "assets/portraits/manny_perez.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 9804,
+      "kb": 9.6,
+      "rgb_std": 98.08,
+      "source_url": "https://static.wikia.nocookie.net/gtawiki/images/3/3e/ManniLPerez-VoiceActress.png/revision/latest",
+      "fallback_kind": "official"
+    },
+    "angela_santalbano": {
+      "path": "assets/portraits/angela_santalbano.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 9568,
+      "kb": 9.3,
+      "rgb_std": 58.41,
+      "source_url": "https://static.wikia.nocookie.net/residentevil/images/e/e9/Angela_Sant%27Albano.jpg/revision/latest",
+      "fallback_kind": "official"
+    },
+    "liam_mcintyre": {
+      "path": "assets/portraits/liam_mcintyre.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 8834,
+      "kb": 8.6,
+      "rgb_std": 51.3,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg/500px-Liam_McIntyre_at_53rd_Saturn_Awards_2026.jpg",
+      "fallback_kind": "official"
+    },
+    "patrick_gibson": {
+      "path": "assets/portraits/patrick_gibson.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 8024,
+      "kb": 7.8,
+      "rgb_std": 60.32,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Patrick_Gibson_at_MCM_Brum_2026_01.jpg/500px-Patrick_Gibson_at_MCM_Brum_2026_01.jpg",
+      "fallback_kind": "official"
+    },
+    "rahul_kohli": {
+      "path": "assets/portraits/rahul_kohli.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 8286,
+      "kb": 8.1,
+      "rgb_std": 53.96,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Rahul_Kohli_April_2015.jpg/500px-Rahul_Kohli_April_2015.jpg",
+      "fallback_kind": "official"
+    },
+    "ishowspeed": {
+      "path": "assets/portraits/ishowspeed.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 16680,
+      "kb": 16.3,
+      "rgb_std": 71.53,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/500px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg",
+      "fallback_kind": "official"
+    },
+    "cdawgva": {
+      "path": "assets/portraits/cdawgva.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 8382,
+      "kb": 8.2,
+      "rgb_std": 62.8,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/CDawgVA%2C_2023.jpg/500px-CDawgVA%2C_2023.jpg",
+      "fallback_kind": "official"
+    },
+    "ohnepixel": {
+      "path": "assets/portraits/ohnepixel.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 9912,
+      "kb": 9.7,
+      "rgb_std": 61.16,
+      "source_url": "https://yt3.googleusercontent.com/tb7-j1OZo92x70bPQkAJ77FahDNkKMVbqbGNlVj5m5Ej7zy91ME7yb-23OhFh9z0X9Pap3X9ag=s900-c-k-c0x00ffffff-no-rj",
+      "fallback_kind": "official"
+    },
+    "cellbit": {
+      "path": "assets/portraits/cellbit.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 6952,
+      "kb": 6.8,
+      "rgb_std": 59.08,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Cellbit_com_seu_cachorrinho_%28Eredin%29.png/500px-Cellbit_com_seu_cachorrinho_%28Eredin%29.png",
+      "fallback_kind": "official"
+    },
+    "lilsimsie": {
+      "path": "assets/portraits/lilsimsie.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 23488,
+      "kb": 22.9,
+      "rgb_std": 62.05,
+      "source_url": "https://images.squarespace-cdn.com/content/v1/65eb2e27f2c70f03f88f6050/0a5294a8-118b-44b5-a5a1-83f15fdacf45/image.jpg",
+      "fallback_kind": "official"
+    },
+    "chovy": {
+      "path": "assets/portraits/chovy.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 7278,
+      "kb": 7.1,
+      "rgb_std": 77.4,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Chovy_MSI_2025.jpg/500px-Chovy_MSI_2025.jpg",
+      "fallback_kind": "official"
+    },
+    "donk": {
+      "path": "assets/portraits/donk.webp",
+      "dims": [
+        320,
+        320
+      ],
+      "bytes": 7078,
+      "kb": 6.9,
+      "rgb_std": 59.51,
+      "source_url": "https://img-cdn.hltv.org/playerbodyshot/xVbHhluSLk5eWQqcYL-bBY.png?ixlib=java-2.1.0&w=400&s=8e517263589f06013ef1459fe040ec82",
+      "fallback_kind": "official"
+    },
+    "zywoo": {
+      "path": "assets/portraits/zywoo.webp",
+      "dims": [
+        262,
+        262
+      ],
+      "bytes": 14420,
+      "kb": 14.1,
+      "rgb_std": 83.98,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/ZywOo_StarLadder_Budapest_Major_2025.jpg/500px-ZywOo_StarLadder_Budapest_Major_2025.jpg",
+      "fallback_kind": "official"
+    }
+  },
+  "totals": {
+    "total_bytes": 3183823,
+    "total_kb": 3109.2,
+    "total_mb": 3.036,
+    "breakdown": {
+      "brand": {
+        "count": 6,
+        "bytes": 156720,
+        "kb": 153.0
+      },
+      "fonts": {
+        "count": 4,
+        "bytes": 607412,
+        "kb": 593.2
+      },
+      "heroes": {
+        "count": 76,
+        "bytes": 1840058,
+        "kb": 1796.9
+      },
+      "logos": {
+        "count": 36,
+        "bytes": 372399,
+        "kb": 363.7
+      },
+      "portraits": {
+        "count": 21,
+        "bytes": 207234,
+        "kb": 202.4
+      }
+    }
+  },
+  "errors": []
+}
