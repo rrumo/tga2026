@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_all  # noqa: E402
 
-EDITED_SRC = Path(r"C:\Users\user1\Downloads\TGA-2026-v2-edited.html")
+EDITED_SRC = Path(r"C:\Users\user1\Downloads\TGA-2026-v2-edited (1).html")
 INDEX_PATH = ROOT / "index.html"
 STANDALONE_PATH = ROOT / "TGA-2026-v2.html"
 DOWNLOADS_OUT = Path(r"C:\Users\user1\Downloads\TGA-2026-v2.html")

@@ -24,7 +24,7 @@
   var currentStageScale = 1;
 
   /* ---- Inline Editor State (Toggle with 'E') ---- */
-  var STORAGE_KEY = 'tga2026_v2_edits_v2';
+  var STORAGE_KEY = 'tga2026_v2_edits_v3';
   var editMode = false;
   var selectedEl = null;
   var hoveredEl = null;
