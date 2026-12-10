@@ -228,7 +228,7 @@
       return;
     }
 
-    var w = window.open('', 'tgaPresenter', 'width=1360,height=840,resizable=yes,scrollbars=yes');
+    var w = window.open('', 'tgaPresenter', 'width=1920,height=1080,resizable=yes,scrollbars=yes');
     if (!w) return;
     presenterWin = w;
 
@@ -252,7 +252,7 @@
       '.p-previews{display:grid;grid-template-columns:1.45fr 0.85fr;gap:18px;min-height:0;min-width:0;}',
       '.p-panel{display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0;}',
       '.p-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-shrink:0;}',
-      '.p-label{font-size:18px;font-weight:800;color:#d6b168;letter-spacing:0.04em;}',
+      '.p-label{font-size:18px;font-weight:800;color:#d6b168;letter-spacing:0.04em;white-space:nowrap;flex-shrink:0;}',
       '.p-next-title{font-size:18px;font-weight:700;color:#c9d1d9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}',
       '.p-preview-wrap{position:relative;flex:1;min-height:0;width:100%;background:#030608;border:1px solid rgba(214,177,104,0.45);border-radius:14px;overflow:hidden;}',
       '.p-preview-inner{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center;pointer-events:none;}',

@@ -231,7 +231,7 @@ HERO_SPECS = {
     "create_aeronautics": ("url", "https://i.ytimg.com/vi/SO8tpWfZjGk/maxresdefault.jpg", {"max_w": 680, "fallback_kind": "official"}),
     "nopixel": ("url", "https://www.nopixel.net/api/media/file/GTARP_NoPixel_Keyart_16x9.webp", {"max_w": 680, "fallback_kind": "official"}),
     "yeonun_kr": ("steam", 3564740, {"max_w": 680, "fallback_kind": "official"}),
-    "endfield": ("url", "https://web-static.hg-cdn.com/upload/image/20261121/c98ae7151d6b0f497697f55792ccd7be.png", {"max_w": 640, "fallback_kind": "official"}),
+    "endfield": ("url", "https://image.api.playstation.com/vulcan/ap/rnd/202611/2422/5c981629f2c3310de66b7191a70b288f810e62379e3b4ae3.png", {"max_w": 720, "fallback_kind": "official"}),
     "arc_raiders": ("steam", 1808500, {"max_w": 680, "fallback_kind": "official"}),
     "witcher3": ("steam", 292030, {"max_w": 680, "fallback_kind": "official"}),
     "helldivers2": ("steam", 553850, {"max_w": 680, "fallback_kind": "official"}),

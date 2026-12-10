@@ -668,6 +668,9 @@ def run_browser_target(
                     )
 
             if capture_presenter and not fast:
+                popup.set_viewport_size({"width": 1920, "height": 1080})
+                popup.evaluate("window.dispatchEvent(new Event('resize'))")
+                popup.wait_for_timeout(150)
                 popup.screenshot(path=str(capture_dir / "presenter_popup.png"))
 
             popup.close()

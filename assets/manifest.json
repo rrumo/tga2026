@@ -875,13 +875,13 @@
     "endfield": {
       "path": "assets/heroes/endfield.webp",
       "dims": [
-        640,
-        360
+        720,
+        405
       ],
-      "bytes": 31218,
-      "kb": 30.5,
-      "rgb_std": 72.61,
-      "source_url": "https://web-static.hg-cdn.com/upload/image/20261121/c98ae7151d6b0f497697f55792ccd7be.png",
+      "bytes": 50550,
+      "kb": 49.4,
+      "rgb_std": 73.71,
+      "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2422/5c981629f2c3310de66b7191a70b288f810e62379e3b4ae3.png",
       "fallback_kind": "official"
     },
     "arc_raiders": {
@@ -1748,9 +1748,9 @@
     }
   },
   "totals": {
-    "total_bytes": 3237206,
-    "total_kb": 3161.3,
-    "total_mb": 3.087,
+    "total_bytes": 3256538,
+    "total_kb": 3180.2,
+    "total_mb": 3.106,
     "breakdown": {
       "brand": {
         "count": 6,
@@ -1764,8 +1764,8 @@
       },
       "heroes": {
         "count": 77,
-        "bytes": 1875460,
-        "kb": 1831.5
+        "bytes": 1894792,
+        "kb": 1850.4
       },
       "logos": {
         "count": 36,

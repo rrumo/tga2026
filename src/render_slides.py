@@ -430,8 +430,8 @@ def render_performance_5(slide: dict[str, Any], res: AssetResolver, total: int) 
         logo_corner = ""
         if n.get("logo"):
             logo_corner = (
-                f'<div style="position:absolute; right:12px; bottom:12px;">'
-                f'{res.logo_html(n["logo"], alt=n["role"], img_style="max-height:42px; max-width:140px;")}'
+                f'<div style="position:absolute; top:10px; right:10px; z-index:4;">'
+                f'{res.logo_html(n["logo"], alt=n["role"], img_style="max-height:36px; max-width:118px;")}'
                 f"</div>"
             )
         cards.append(f"""
@@ -833,7 +833,7 @@ def render_global_confirmed_5(slide: dict[str, Any], res: AssetResolver, total: 
           <div class="rumor-hero-banner" style="height:200px; border-radius:0; border:none;">
             <img class="hero-img" src="{esc(res.hero(it['hero']))}" alt="{esc(it['title'])}"/>
             <div class="rumor-hero-scrim"></div>
-            <div style="position:absolute; left:16px; top:14px;">
+            <div style="position:absolute; left:16px; top:14px; z-index:4;">
               <span class="tga-badge on-art cyan">{esc(it['badge'])}</span>
             </div>
             <div class="rumor-hero-overlay">
@@ -872,7 +872,7 @@ def render_rumor_quad(slide: dict[str, Any], res: AssetResolver, total: int) -> 
           <div class="quad-art">
             <img src="{esc(res.hero(c['hero']))}" alt="{esc(c['title'])}"/>
             <div style="position:absolute; inset:0; background:linear-gradient(90deg,transparent 65%,rgba(17,27,34,0.95) 100%);"></div>
-            <div style="position:absolute; left:14px; top:14px;">
+            <div style="position:absolute; left:14px; top:14px; z-index:4;">
               <span class="tga-badge on-art {tone}">{esc(c['tier'])}</span>
             </div>
           </div>
@@ -901,8 +901,8 @@ def render_tier_cd(slide: dict[str, Any], res: AssetResolver, total: int) -> str
           <div class="rumor-hero-banner" style="height:190px; border-radius:0; border:none;">
             <img class="hero-img" src="{esc(res.hero(c['hero']))}" alt="{esc(c['title'])}"/>
             <div class="rumor-hero-scrim"></div>
-            <div style="position:absolute; left:16px; top:14px;">
-              <span class="tga-badge amber">{esc(c['tier'])}</span>
+            <div style="position:absolute; left:16px; top:14px; z-index:4;">
+              <span class="tga-badge on-art amber">{esc(c['tier'])}</span>
             </div>
             <div class="rumor-hero-overlay">
               <h3 class="tga-card-title" style="font-size:28px;">{esc(c['title'])}</h3>

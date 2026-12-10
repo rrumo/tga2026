@@ -98,7 +98,7 @@
             "title": "붉은사막 본상 스넙(Snub) 논란",
             "bullets": [
               "주요 본상·액션 전부 탈락 후 <strong>커뮤니티 지원 1개 부문만 지명됨</strong>",
-              "&lt;팰월드&gt; Bucky가 \"끔찍한 유감\" 공개 비판해 <strong>서구 편향 논쟁 점화함</strong>"
+              "<팰월드> Bucky가 \"끔찍한 유감\" 공개 비판해 <strong>서구 편향 논쟁 점화함</strong>"
             ]
           }
         ]
@@ -1068,7 +1068,7 @@
         ],
         "reddit_tension": [
           "해외 비판: \"TGA 심사단이 롤드컵 성적과 무관하게 매년 관성적으로 Gen.G·Chovy 지명함\"",
-          "선수상: Chovy · donk · ZywOo 외 Yatoro(Dota 2) · erde(LOUD) 경합 · LPL BLG·Knight 탈락 논쟁함"
+          "선수상: Chovy · donk · ZywOo · Yatoro(Dota 2) 4파전 속 LPL BLG·Knight 탈락 논쟁함"
         ]
       },
       "notes": "[슬라이드 #21] 이스포츠 3대 부문: 한국 팬들의 관심은 Gen.G와 Chovy(정지훈) 선수의 수상 여부입니다. 다만 해외 레딧에서는 BLG·Knight 탈락 논란과 함께 CS2 진영의 donk·ZywOo·Team Vitality 우세론이 매우 강합니다."
@@ -1489,7 +1489,7 @@
             "title_kr": "인저스티스 3",
             "title_en": "Injustice 3 · NetherRealm / Warner Bros.",
             "hero": "injustice3",
-            "logo": "injustice3",
+            "logo": null,
             "source": "키아트·인게임 유출 → 워너 즉각 DMCA 삭제 + 네더렐름 테스트 앱",
             "bullets": [
               "배트맨 vs 붉은 눈 슈퍼맨 키아트 유출 직후 <strong>워너 법무팀이 전 플랫폼 삭제</strong>함",

@@ -348,11 +348,18 @@ body {
   border: 1px solid var(--border);
 }
 
+.tga-badge.gold { background: var(--gold-soft); color: var(--gold-bright); border: 1px solid var(--gold-border); }
+.tga-badge.cyan { background: var(--cyan-soft); color: var(--cyan); border: 1px solid var(--cyan-border); }
+.tga-badge.emerald { background: var(--emerald-soft); color: #8ff0be; border: 1px solid var(--emerald-border); }
+.tga-badge.amber { background: var(--amber-soft); color: #ffc182; border: 1px solid var(--amber-border); }
+.tga-badge.crimson { background: var(--crimson-soft); color: #ffb3ae; border: 1px solid var(--crimson-border); }
+.tga-badge.slate { background: rgba(244, 239, 230, 0.08); color: var(--text-2); border: 1px solid var(--border); }
+
 .tga-badge.on-art {
-  background: rgba(6, 11, 15, 0.92);
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: #060b0f !important;
+  border: 1px solid rgba(255, 255, 255, 0.34);
   color: #f4efe6;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.85);
 }
 
 .tga-badge.on-art.cyan {
@@ -370,12 +377,15 @@ body {
   color: #ffc182;
 }
 
-.tga-badge.gold { background: var(--gold-soft); color: var(--gold-bright); border: 1px solid var(--gold-border); }
-.tga-badge.cyan { background: var(--cyan-soft); color: var(--cyan); border: 1px solid var(--cyan-border); }
-.tga-badge.emerald { background: var(--emerald-soft); color: #8ff0be; border: 1px solid var(--emerald-border); }
-.tga-badge.amber { background: var(--amber-soft); color: #ffc182; border: 1px solid var(--amber-border); }
-.tga-badge.crimson { background: var(--crimson-soft); color: #ffb3ae; border: 1px solid var(--crimson-border); }
-.tga-badge.slate { background: rgba(244, 239, 230, 0.08); color: var(--text-2); border: 1px solid var(--border); }
+.tga-badge.on-art.emerald {
+  border-color: var(--emerald-border);
+  color: #8ff0be;
+}
+
+.tga-badge.on-art.crimson {
+  border-color: var(--crimson-border);
+  color: #ffb3ae;
+}
 
 /* Logo Contrast Plates (Driven by manifest.json lum/plate) */
 .logo-plate {
