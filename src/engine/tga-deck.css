@@ -387,27 +387,40 @@ body {
   color: #ffb3ae;
 }
 
-/* Logo Contrast Plates (Driven by manifest.json lum/plate) */
+/* Logo Contrast Plates — Transparent (no opaque box behind logos) */
 .logo-plate {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
-  padding: 10px 18px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
   flex-shrink: 0;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .logo-plate--light {
-  background: var(--bg-ivory);
-  border: 1px solid rgba(214, 177, 104, 0.55);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.38);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.logo-plate--light img {
+  filter: drop-shadow(0 0 2px rgba(244, 239, 230, 0.78))
+          drop-shadow(0 0 10px rgba(244, 239, 230, 0.34))
+          drop-shadow(0 6px 16px rgba(0, 0, 0, 0.92));
 }
 
 .logo-plate--dark {
-  background: rgba(6, 11, 15, 0.78);
-  border: 1px solid rgba(244, 239, 230, 0.18);
-  backdrop-filter: blur(10px);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.logo-plate--dark img {
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.9));
 }
 
 .logo-plate img {
@@ -1380,7 +1393,7 @@ body {
   right: 12px;
   bottom: 12px;
   height: 54px;
-  padding: 6px 10px;
+  padding: 0;
 }
 
 .esports-team-logo img {
@@ -1706,4 +1719,162 @@ body {
   .tga-overview-item {
     transition: none;
   }
+}
+
+/* ============================================================
+   INLINE EDIT MODE (Toggle with 'E' key)
+   Hidden by default so broadcast output stays 100% clean.
+   ============================================================ */
+.tga-edit-bar {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9500;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: rgba(11, 18, 23, 0.95);
+  border: 1px solid var(--gold-border);
+  border-radius: 14px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(16px);
+  font-family: var(--font-body);
+  color: var(--text-1);
+  user-select: none;
+  flex-wrap: nowrap;
+  max-width: calc(100vw - 32px);
+  overflow-x: auto;
+}
+
+body.tga-editing .tga-edit-bar {
+  display: flex;
+}
+
+.tga-edit-pill {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 800;
+  color: #060b0f;
+  background: var(--gold-bright);
+  padding: 4px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.tga-edit-sep {
+  width: 1px;
+  height: 22px;
+  background: rgba(244, 239, 230, 0.16);
+  flex-shrink: 0;
+}
+
+.tga-edit-btn {
+  background: #14212a;
+  color: var(--text-1);
+  border: 1px solid rgba(244, 239, 230, 0.18);
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.tga-edit-btn:hover {
+  background: #1e313f;
+  border-color: var(--gold-border);
+}
+
+.tga-edit-btn.primary {
+  background: var(--gold);
+  color: #060b0f;
+  border-color: var(--gold-bright);
+}
+
+.tga-edit-btn.primary:hover {
+  background: var(--gold-bright);
+}
+
+.tga-edit-btn.danger {
+  color: #ffb3ae;
+  border-color: var(--crimson-border);
+}
+
+.tga-edit-btn.danger:hover {
+  background: var(--crimson-soft);
+}
+
+.tga-edit-hint {
+  font-size: 13px;
+  color: var(--text-3);
+  white-space: nowrap;
+}
+
+body.tga-editing .tga-slide.active * {
+  cursor: grab;
+}
+
+body.tga-editing .tga-slide.active [contenteditable="true"] {
+  cursor: text !important;
+  outline: 2px solid var(--cyan) !important;
+  outline-offset: 3px;
+  background: rgba(6, 11, 15, 0.55);
+  border-radius: 6px;
+}
+
+.tga-edit-hover {
+  outline: 1.5px dashed rgba(78, 202, 230, 0.72) !important;
+  outline-offset: 2px;
+}
+
+.tga-edit-selected {
+  outline: 2.5px dashed var(--gold-bright) !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px rgba(214, 177, 104, 0.16) !important;
+}
+
+.tga-free-text {
+  position: absolute !important;
+  left: 50%;
+  top: 50%;
+  z-index: 40;
+  min-width: 140px;
+  padding: 10px 18px;
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-1);
+  background: rgba(6, 11, 15, 0.72);
+  border: 1px solid var(--gold-border);
+  border-radius: 12px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.85);
+  line-height: 1.3;
+}
+
+.tga-edit-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9600;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: rgba(11, 18, 23, 0.94);
+  border: 1px solid var(--gold-border);
+  color: var(--gold-bright);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.tga-edit-toast.show {
+  opacity: 1;
 }

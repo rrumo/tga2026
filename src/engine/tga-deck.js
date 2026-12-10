@@ -21,6 +21,24 @@
   var current = 0;
   var overviewBuilt = false;
   var presenterWin = null;
+  var currentStageScale = 1;
+
+  /* ---- Inline Editor State (Toggle with 'E') ---- */
+  var STORAGE_KEY = 'tga2026_v2_edits_v1';
+  var editMode = false;
+  var selectedEl = null;
+  var hoveredEl = null;
+  var editingTextEl = null;
+  var editBar = null;
+  var editToast = null;
+  var editToastTimer = null;
+  var undoStacks = {};
+  var originalSlidesHtml = [];
+  var dragState = null;
+
+  for (var initIdx = 0; initIdx < total; initIdx++) {
+    originalSlidesHtml.push(slides[initIdx].innerHTML);
+  }
 
   function clampIndex(idx) {
     if (total === 0) return 0;
@@ -34,6 +52,7 @@
     var vw = window.innerWidth || STAGE_W;
     var vh = window.innerHeight || STAGE_H;
     var scale = Math.min(vw / STAGE_W, vh / STAGE_H);
+    currentStageScale = scale > 0 ? scale : 1;
     stage.style.transform = 'scale(' + scale.toFixed(6) + ')';
   }
 
@@ -73,6 +92,7 @@
   function buildOverview() {
     if (overviewBuilt || !overviewGrid) return;
     overviewBuilt = true;
+    overviewGrid.innerHTML = '';
     var frag = document.createDocumentFragment();
     for (var i = 0; i < total; i++) {
       (function (idx) {
@@ -425,24 +445,482 @@
     }, 80);
   }
 
+  /* ============================================================
+     INLINE ELEMENT & TEXT EDITOR (Press 'E' to toggle)
+     - Single click: select element (drag to move, +/- scale, A-/A+ font, Del)
+     - Double click: inline text edit (contenteditable)
+     - Auto-saves edits per slide to localStorage
+     - Export standalone HTML with all edits baked in
+     ============================================================ */
+  function showToast(msg) {
+    if (!editToast) {
+      editToast = document.createElement('div');
+      editToast.className = 'tga-edit-toast';
+      document.body.appendChild(editToast);
+    }
+    editToast.textContent = msg;
+    editToast.classList.add('show');
+    if (editToastTimer) clearTimeout(editToastTimer);
+    editToastTimer = setTimeout(function () {
+      if (editToast) editToast.classList.remove('show');
+    }, 1800);
+  }
+
+  function loadSavedEdits() {
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var map = JSON.parse(raw);
+      if (!map || typeof map !== 'object') return;
+      for (var k in map) {
+        if (!Object.prototype.hasOwnProperty.call(map, k)) continue;
+        var idx = parseInt(k, 10);
+        if (!isNaN(idx) && idx >= 0 && idx < total && typeof map[k] === 'string') {
+          slides[idx].innerHTML = map[k];
+        }
+      }
+    } catch (_) {
+      // Ignore storage errors (e.g. strict file:// privacy settings)
+    }
+  }
+
+  function getCleanSlideInnerHtml(idx) {
+    var clone = slides[idx].cloneNode(true);
+    var marked = clone.querySelectorAll('.tga-edit-selected, .tga-edit-hover, [contenteditable]');
+    for (var i = 0; i < marked.length; i++) {
+      marked[i].classList.remove('tga-edit-selected', 'tga-edit-hover');
+      marked[i].removeAttribute('contenteditable');
+    }
+    return clone.innerHTML;
+  }
+
+  function saveSlideEdit(idx) {
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      var map = raw ? JSON.parse(raw) : {};
+      if (!map || typeof map !== 'object') map = {};
+      var html = getCleanSlideInnerHtml(idx);
+      if (html === originalSlidesHtml[idx]) {
+        delete map[String(idx)];
+      } else {
+        map[String(idx)] = html;
+      }
+      if (Object.keys(map).length === 0) {
+        window.localStorage.removeItem(STORAGE_KEY);
+      } else {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+      }
+    } catch (_) {
+      // Ignore storage quota / restriction
+    }
+    overviewBuilt = false;
+    syncPresenter();
+  }
+
+  function pushUndo(idx) {
+    if (!undoStacks[idx]) undoStacks[idx] = [];
+    var snap = getCleanSlideInnerHtml(idx);
+    var st = undoStacks[idx];
+    if (st.length === 0 || st[st.length - 1] !== snap) {
+      st.push(snap);
+      if (st.length > 30) st.shift();
+    }
+  }
+
+  function clearSelection() {
+    stopTextEditing();
+    if (selectedEl) {
+      selectedEl.classList.remove('tga-edit-selected');
+      selectedEl = null;
+    }
+    if (hoveredEl) {
+      hoveredEl.classList.remove('tga-edit-hover');
+      hoveredEl = null;
+    }
+  }
+
+  function stopTextEditing() {
+    if (editingTextEl) {
+      editingTextEl.removeAttribute('contenteditable');
+      editingTextEl = null;
+      saveSlideEdit(current);
+    }
+  }
+
+  function selectElement(el) {
+    if (selectedEl === el) return;
+    stopTextEditing();
+    if (selectedEl) selectedEl.classList.remove('tga-edit-selected');
+    selectedEl = el;
+    if (selectedEl) {
+      selectedEl.classList.remove('tga-edit-hover');
+      selectedEl.classList.add('tga-edit-selected');
+    }
+  }
+
+  function getEditableTarget(rawTarget) {
+    var activeSlide = slides[current];
+    if (!activeSlide || !rawTarget || !activeSlide.contains(rawTarget)) return null;
+    if (rawTarget === activeSlide) return null;
+    if (rawTarget.classList && rawTarget.classList.contains('tga-backdrop')) return null;
+    if (rawTarget.closest && rawTarget.closest('aside.notes')) return null;
+    return rawTarget;
+  }
+
+  function applyElementTransform(el, dx, dy, sc) {
+    el.setAttribute('data-tga-dx', String(Math.round(dx)));
+    el.setAttribute('data-tga-dy', String(Math.round(dy)));
+    el.setAttribute('data-tga-sc', sc.toFixed(3));
+    el.style.transform = 'translate(' + Math.round(dx) + 'px, ' + Math.round(dy) + 'px) scale(' + sc.toFixed(3) + ')';
+  }
+
+  function readElementTransform(el) {
+    return {
+      dx: parseFloat(el.getAttribute('data-tga-dx') || '0') || 0,
+      dy: parseFloat(el.getAttribute('data-tga-dy') || '0') || 0,
+      sc: parseFloat(el.getAttribute('data-tga-sc') || '1') || 1
+    };
+  }
+
+  function adjustFontSize(delta) {
+    if (!selectedEl) {
+      showToast('먼저 요소를 클릭해 선택해줘');
+      return;
+    }
+    pushUndo(current);
+    var cs = window.getComputedStyle(selectedEl);
+    var cur = parseFloat(cs.fontSize) || 24;
+    var nextSize = Math.max(12, Math.min(180, Math.round(cur + delta)));
+    selectedEl.style.fontSize = nextSize + 'px';
+    saveSlideEdit(current);
+    showToast('글자 크기: ' + nextSize + 'px');
+  }
+
+  function adjustScale(factorDelta) {
+    if (!selectedEl) {
+      showToast('먼저 요소를 클릭해 선택해줘');
+      return;
+    }
+    pushUndo(current);
+    var t = readElementTransform(selectedEl);
+    var nextSc = Math.max(0.25, Math.min(3.0, t.sc + factorDelta));
+    applyElementTransform(selectedEl, t.dx, t.dy, nextSc);
+    saveSlideEdit(current);
+    showToast('요소 크기: ' + Math.round(nextSc * 100) + '%');
+  }
+
+  function deleteSelected() {
+    if (!selectedEl) {
+      showToast('먼저 삭제할 요소를 선택해줘');
+      return;
+    }
+    var target = selectedEl;
+    pushUndo(current);
+    clearSelection();
+    if (target.parentNode) target.parentNode.removeChild(target);
+    saveSlideEdit(current);
+    showToast('요소 삭제됨 (Ctrl+Z 되돌리기)');
+  }
+
+  function resetSelectedTransform() {
+    if (!selectedEl) {
+      showToast('먼저 요소를 선택해줘');
+      return;
+    }
+    pushUndo(current);
+    selectedEl.removeAttribute('data-tga-dx');
+    selectedEl.removeAttribute('data-tga-dy');
+    selectedEl.removeAttribute('data-tga-sc');
+    selectedEl.style.transform = '';
+    selectedEl.style.fontSize = '';
+    saveSlideEdit(current);
+    showToast('선택 요소 위치/크기 초기화됨');
+  }
+
+  function addFreeText() {
+    var activeSlide = slides[current];
+    if (!activeSlide) return;
+    pushUndo(current);
+    var box = document.createElement('div');
+    box.className = 'tga-free-text';
+    box.textContent = '새 텍스트 (더블클릭해 수정)';
+    applyElementTransform(box, -120, -40, 1);
+    activeSlide.appendChild(box);
+    selectElement(box);
+    startTextEditing(box);
+    saveSlideEdit(current);
+  }
+
+  function startTextEditing(el) {
+    if (!el) return;
+    if (el.tagName && el.tagName.toLowerCase() === 'img') {
+      showToast('이미지는 드래그로 이동하거나 확대/축소할 수 있어');
+      return;
+    }
+    pushUndo(current);
+    editingTextEl = el;
+    el.setAttribute('contenteditable', 'true');
+    el.focus();
+  }
+
+  function undoCurrentSlide() {
+    var st = undoStacks[current];
+    if (!st || st.length === 0) {
+      showToast('되돌릴 작업이 없어');
+      return;
+    }
+    clearSelection();
+    slides[current].innerHTML = st.pop();
+    saveSlideEdit(current);
+    showToast('실행 취소됨');
+  }
+
+  function resetCurrentSlide() {
+    pushUndo(current);
+    clearSelection();
+    slides[current].innerHTML = originalSlidesHtml[current];
+    saveSlideEdit(current);
+    showToast('현재 슬라이드 원본 복구됨');
+  }
+
+  function exportEditedHtml() {
+    stopTextEditing();
+    var wasEditing = editMode;
+    if (wasEditing) {
+      clearSelection();
+      document.body.classList.remove('tga-editing');
+    }
+    var docClone = document.documentElement.cloneNode(true);
+    var bar = docClone.querySelector('#tga-edit-bar');
+    if (bar && bar.parentNode) bar.parentNode.removeChild(bar);
+    var toast = docClone.querySelector('.tga-edit-toast');
+    if (toast && toast.parentNode) toast.parentNode.removeChild(toast);
+    var ov = docClone.querySelector('#tga-overview');
+    if (ov) {
+      ov.classList.remove('open');
+      var og = ov.querySelector('#tga-overview-grid');
+      if (og) og.innerHTML = '';
+    }
+    var nd = docClone.querySelector('#tga-notes-drawer');
+    if (nd) nd.classList.remove('open');
+    var marked = docClone.querySelectorAll('.tga-edit-selected, .tga-edit-hover, [contenteditable]');
+    for (var i = 0; i < marked.length; i++) {
+      marked[i].classList.remove('tga-edit-selected', 'tga-edit-hover');
+      marked[i].removeAttribute('contenteditable');
+    }
+    var outHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+    if (wasEditing) {
+      document.body.classList.add('tga-editing');
+    }
+    var blob = new Blob([outHtml], { type: 'text/html;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'TGA-2026-v2-edited.html';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+    showToast('편집본 HTML 다운로드됨 (TGA-2026-v2-edited.html)');
+  }
+
+  function ensureEditBar() {
+    if (editBar) return;
+    editBar = document.createElement('div');
+    editBar.id = 'tga-edit-bar';
+    editBar.className = 'tga-edit-bar';
+    editBar.innerHTML = [
+      '<span class="tga-edit-pill" id="tga-edit-slide-pill">편집 #01</span>',
+      '<span class="tga-edit-hint">클릭=선택/드래그 · 더블클릭=텍스트</span>',
+      '<span class="tga-edit-sep"></span>',
+      '<button type="button" class="tga-edit-btn" data-ed="font-minus" title="글자 작게">A-</button>',
+      '<button type="button" class="tga-edit-btn" data-ed="font-plus" title="글자 크게">A+</button>',
+      '<button type="button" class="tga-edit-btn" data-ed="scale-minus" title="요소 축소">축소</button>',
+      '<button type="button" class="tga-edit-btn" data-ed="scale-plus" title="요소 확대">확대</button>',
+      '<button type="button" class="tga-edit-btn" data-ed="add-text" title="새 텍스트 박스 추가">+ 텍스트</button>',
+      '<button type="button" class="tga-edit-btn" data-ed="reset-el" title="선택 요소 원위치">원위치</button>',
+      '<button type="button" class="tga-edit-btn danger" data-ed="delete" title="선택 요소 삭제 (Del)">삭제</button>',
+      '<span class="tga-edit-sep"></span>',
+      '<button type="button" class="tga-edit-btn" data-ed="undo" title="실행 취소 (Ctrl+Z)">되돌리기</button>',
+      '<button type="button" class="tga-edit-btn" data-ed="reset-slide" title="이 슬라이드 원본 복구">슬라이드 복구</button>',
+      '<button type="button" class="tga-edit-btn primary" data-ed="export" title="수정 반영된 단독 HTML 파일 저장">HTML 저장</button>',
+      '<button type="button" class="tga-edit-btn" data-ed="close" title="편집 종료 (E)">완료 (E)</button>'
+    ].join('');
+    document.body.appendChild(editBar);
+
+    editBar.addEventListener('click', function (ev) {
+      var btn = ev.target && ev.target.closest ? ev.target.closest('[data-ed]') : null;
+      if (!btn) return;
+      ev.stopPropagation();
+      var act = btn.getAttribute('data-ed');
+      if (act === 'font-minus') adjustFontSize(-4);
+      else if (act === 'font-plus') adjustFontSize(4);
+      else if (act === 'scale-minus') adjustScale(-0.08);
+      else if (act === 'scale-plus') adjustScale(0.08);
+      else if (act === 'add-text') addFreeText();
+      else if (act === 'reset-el') resetSelectedTransform();
+      else if (act === 'delete') deleteSelected();
+      else if (act === 'undo') undoCurrentSlide();
+      else if (act === 'reset-slide') resetCurrentSlide();
+      else if (act === 'export') exportEditedHtml();
+      else if (act === 'close') toggleEditMode(false);
+    });
+  }
+
+  function updateEditBarSlideLabel() {
+    var pill = document.getElementById('tga-edit-slide-pill');
+    if (pill) {
+      var n = (current + 1 < 10 ? '0' : '') + (current + 1);
+      pill.textContent = '편집 #' + n;
+    }
+  }
+
+  function toggleEditMode(forceState) {
+    var nextState = typeof forceState === 'boolean' ? forceState : !editMode;
+    if (nextState === editMode) return;
+    editMode = nextState;
+    if (editMode) {
+      ensureEditBar();
+      toggleOverview(false);
+      document.body.classList.add('tga-editing');
+      updateEditBarSlideLabel();
+      showToast('편집 모드 ON (클릭: 이동/크기 · 더블클릭: 텍스트 · E: 종료)');
+    } else {
+      clearSelection();
+      document.body.classList.remove('tga-editing');
+      showToast('편집 모드 OFF (변경 자동 저장됨)');
+    }
+  }
+
+  if (stage) {
+    stage.addEventListener('mousemove', function (ev) {
+      if (!editMode) return;
+      if (dragState) {
+        var dx = dragState.startDx + (ev.clientX - dragState.startX) / currentStageScale;
+        var dy = dragState.startDy + (ev.clientY - dragState.startY) / currentStageScale;
+        if (!dragState.moved && (Math.abs(ev.clientX - dragState.startX) > 3 || Math.abs(ev.clientY - dragState.startY) > 3)) {
+          dragState.moved = true;
+          pushUndo(current);
+        }
+        if (dragState.moved) {
+          applyElementTransform(dragState.el, dx, dy, dragState.sc);
+        }
+        return;
+      }
+      if (editingTextEl) return;
+      var t = getEditableTarget(ev.target);
+      if (hoveredEl && hoveredEl !== t) {
+        hoveredEl.classList.remove('tga-edit-hover');
+      }
+      hoveredEl = (t && t !== selectedEl) ? t : null;
+      if (hoveredEl) hoveredEl.classList.add('tga-edit-hover');
+    });
+
+    stage.addEventListener('mousedown', function (ev) {
+      if (!editMode || ev.button !== 0) return;
+      var t = getEditableTarget(ev.target);
+      if (!t) {
+        clearSelection();
+        return;
+      }
+      if (editingTextEl && (editingTextEl === t || editingTextEl.contains(t))) {
+        return;
+      }
+      selectElement(t);
+      var tr = readElementTransform(t);
+      dragState = {
+        el: t,
+        startX: ev.clientX,
+        startY: ev.clientY,
+        startDx: tr.dx,
+        startDy: tr.dy,
+        sc: tr.sc,
+        moved: false
+      };
+      ev.preventDefault();
+    });
+
+    window.addEventListener('mouseup', function () {
+      if (dragState) {
+        var didMove = dragState.moved;
+        dragState = null;
+        if (didMove) saveSlideEdit(current);
+      }
+    });
+
+    stage.addEventListener('dblclick', function (ev) {
+      if (!editMode) return;
+      var t = getEditableTarget(ev.target);
+      if (!t) return;
+      ev.preventDefault();
+      ev.stopPropagation();
+      selectElement(t);
+      startTextEditing(t);
+    });
+  }
+
   function handleKeyDown(ev) {
-    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
     var tag = ev.target && ev.target.tagName ? ev.target.tagName.toLowerCase() : '';
-    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    var isEditable = (tag === 'input' || tag === 'textarea' || tag === 'select' || (ev.target && ev.target.isContentEditable));
+
+    if (editMode && (ev.ctrlKey || ev.metaKey) && (ev.key === 'z' || ev.key === 'Z') && !isEditable) {
+      ev.preventDefault();
+      undoCurrentSlide();
+      return;
+    }
+
+    if (isEditable) {
+      if (ev.key === 'Escape') {
+        ev.preventDefault();
+        stopTextEditing();
+      }
+      return;
+    }
+
+    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
 
     var key = ev.key;
+    if (key === 'e' || key === 'E') {
+      ev.preventDefault();
+      toggleEditMode();
+      return;
+    }
+
+    if (editMode) {
+      if (key === 'Delete' || key === 'Backspace') {
+        if (selectedEl) {
+          ev.preventDefault();
+          deleteSelected();
+          return;
+        }
+      } else if (key === 'Escape') {
+        ev.preventDefault();
+        if (selectedEl) clearSelection();
+        else toggleEditMode(false);
+        return;
+      }
+    }
+
     if (key === 'ArrowRight' || key === 'ArrowDown' || key === ' ' || key === 'PageDown') {
       ev.preventDefault();
+      if (editMode) clearSelection();
       next();
+      if (editMode) updateEditBarSlideLabel();
     } else if (key === 'ArrowLeft' || key === 'ArrowUp' || key === 'PageUp') {
       ev.preventDefault();
+      if (editMode) clearSelection();
       prev();
+      if (editMode) updateEditBarSlideLabel();
     } else if (key === 'Home') {
       ev.preventDefault();
+      if (editMode) clearSelection();
       goTo(0);
+      if (editMode) updateEditBarSlideLabel();
     } else if (key === 'End') {
       ev.preventDefault();
+      if (editMode) clearSelection();
       goTo(total - 1);
+      if (editMode) updateEditBarSlideLabel();
     } else if (key === 'o' || key === 'O') {
       ev.preventDefault();
       toggleOverview();
@@ -502,10 +980,13 @@
     openPresenter: openPresenter,
     toggleOverview: toggleOverview,
     toggleNotes: toggleNotes,
+    toggleEditMode: toggleEditMode,
+    exportEditedHtml: exportEditedHtml,
     get current() { return current; },
     get total() { return total; }
   };
 
+  loadSavedEdits();
   scaleStage();
   goTo(parseInitialSlide());
 })();

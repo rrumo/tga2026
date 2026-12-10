@@ -1015,7 +1015,7 @@
       ],
       "bytes": 7383,
       "kb": 7.2,
-      "lum": 145.0,
+      "lum": 161.6,
       "plate": "dark",
       "source_url": "https://www.rockstargames.com/VI/_next/static/media/poster_logo.0m-7c805zusl7.png",
       "fallback_kind": "official"
@@ -1029,7 +1029,7 @@
       ],
       "bytes": 10295,
       "kb": 10.1,
-      "lum": 42.0,
+      "lum": 41.7,
       "plate": "light",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/eb72437e3189209b84923e7b53f4fdec1b79fc72/logo_koreana_2x.png",
       "fallback_kind": "official"
@@ -1071,7 +1071,7 @@
       ],
       "bytes": 4644,
       "kb": 4.5,
-      "lum": 247.3,
+      "lum": 247.4,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/2af324b14b556bc589b3dd9124d8ab6cd2529e26/logo_koreana_2x.png",
       "fallback_kind": "official"
@@ -1085,7 +1085,7 @@
       ],
       "bytes": 12863,
       "kb": 12.6,
-      "lum": 136.9,
+      "lum": 136.4,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/9a952c508ccf850001abbc78fb5b358961ff3a80/logo_koreana_2x.png",
       "fallback_kind": "official"
@@ -1099,7 +1099,7 @@
       ],
       "bytes": 6871,
       "kb": 6.7,
-      "lum": 127.6,
+      "lum": 118.6,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/405574ce52d96aaad729fa0fe926db98078e8efb/logo_2x.png",
       "fallback_kind": "official"
@@ -1113,7 +1113,7 @@
       ],
       "bytes": 16532,
       "kb": 16.1,
-      "lum": 145.0,
+      "lum": 143.7,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4225980/f17457febff89e99c93e1afdd0cf272904f52ff3/logo_koreana_2x.png",
       "fallback_kind": "official"
@@ -1127,7 +1127,7 @@
       ],
       "bytes": 12741,
       "kb": 12.4,
-      "lum": 178.8,
+      "lum": 178.0,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/50f6f39e38d4589a52fee63e15b3c28160745adc/logo_koreana_2x.png",
       "fallback_kind": "official"
@@ -1141,7 +1141,7 @@
       ],
       "bytes": 10225,
       "kb": 10.0,
-      "lum": 72.1,
+      "lum": 67.2,
       "plate": "light",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/3345984f772e14dc90a3f46f508f23437b1038c0/logo_2x.png",
       "fallback_kind": "official"
@@ -1155,7 +1155,7 @@
       ],
       "bytes": 16759,
       "kb": 16.4,
-      "lum": 103.5,
+      "lum": 102.6,
       "plate": "light",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/b67dd8218970ed7fc90ae774bbfe47c237ceaccc/logo_2x.png",
       "fallback_kind": "official"
@@ -1183,7 +1183,7 @@
       ],
       "bytes": 15285,
       "kb": 14.9,
-      "lum": 204.9,
+      "lum": 204.8,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2852190/3b8055f52cea05cd38facf2c1a278cfed3a67edb/logo_2x.png",
       "fallback_kind": "official"
@@ -1197,7 +1197,7 @@
       ],
       "bytes": 5739,
       "kb": 5.6,
-      "lum": 177.0,
+      "lum": 169.1,
       "plate": "dark",
       "source_url": "https://static.wikia.nocookie.net/mrfz/images/3/31/Arknights_Endfield_logo.png/revision/latest",
       "fallback_kind": "official"
@@ -1211,7 +1211,7 @@
       ],
       "bytes": 13221,
       "kb": 12.9,
-      "lum": 139.0,
+      "lum": 129.6,
       "plate": "dark",
       "source_url": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2716/dd6019ceff89c7547dad9382fb11d8256301f6f3af4a7e8a.png",
       "fallback_kind": "official"
@@ -1225,8 +1225,8 @@
       ],
       "bytes": 17005,
       "kb": 16.6,
-      "lum": 109.9,
-      "plate": "light",
+      "lum": 109.5,
+      "plate": "dark",
       "source_url": "https://upload.wikimedia.org/wikipedia/fr/8/88/Star_Wars_Knights_of_the_Old_Republic_Remake_Logo.png",
       "fallback_kind": "official"
     },
@@ -1239,7 +1239,7 @@
       ],
       "bytes": 15835,
       "kb": 15.5,
-      "lum": 89.4,
+      "lum": 88.8,
       "plate": "light",
       "source_url": "https://public.cdn.cdpr.app/thewitcher/website/build/3089344972-9cec29fb/_next/static/media/logo-top-ko.0cnt_f68x6kv6.png",
       "fallback_kind": "official"
@@ -1281,8 +1281,8 @@
       ],
       "bytes": 20050,
       "kb": 19.6,
-      "lum": 112.9,
-      "plate": "light",
+      "lum": 112.1,
+      "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4245560/3fdaf2c4a7653e675d6536b41148969ea693154b/logo_2x.png",
       "fallback_kind": "official"
     },
@@ -1295,7 +1295,7 @@
       ],
       "bytes": 12523,
       "kb": 12.2,
-      "lum": 161.4,
+      "lum": 156.3,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3230430/beff0755822d36df44f23d2a0d0d7cd3e4477173/logo_2x.png",
       "fallback_kind": "official"
@@ -1342,7 +1342,7 @@
       ],
       "bytes": 11758,
       "kb": 11.5,
-      "lum": 83.7,
+      "lum": 83.0,
       "plate": "light",
       "source_url": "https://static.wikia.nocookie.net/zelda_gamepedia_en/images/a/aa/OoT_English_Logo.png/revision/latest",
       "fallback_kind": "official"
@@ -1356,8 +1356,8 @@
       ],
       "bytes": 4376,
       "kb": 4.3,
-      "lum": 12.9,
-      "plate": "light",
+      "lum": 111.8,
+      "plate": "dark",
       "source_url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Kingdom_Hearts_IV_logo.png",
       "fallback_kind": "official"
     },
@@ -1370,7 +1370,7 @@
       ],
       "bytes": 10807,
       "kb": 10.6,
-      "lum": 141.4,
+      "lum": 140.5,
       "plate": "dark",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/The_Simpsons_yellow_logo.svg/500px-The_Simpsons_yellow_logo.svg.png",
       "fallback_kind": "franchise_official"
@@ -1384,7 +1384,7 @@
       ],
       "bytes": 6289,
       "kb": 6.1,
-      "lum": 247.6,
+      "lum": 247.0,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/logo_2x.png",
       "fallback_kind": "official"
@@ -1412,7 +1412,7 @@
       ],
       "bytes": 21074,
       "kb": 20.6,
-      "lum": 115.0,
+      "lum": 110.8,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582960/logo_2x.png",
       "fallback_kind": "official"
@@ -1426,7 +1426,7 @@
       ],
       "bytes": 11823,
       "kb": 11.5,
-      "lum": 102.3,
+      "lum": 101.8,
       "plate": "light",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2814860/logo_2x.png",
       "fallback_kind": "official"
@@ -1440,7 +1440,7 @@
       ],
       "bytes": 11568,
       "kb": 11.3,
-      "lum": 187.9,
+      "lum": 185.9,
       "plate": "dark",
       "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388860/logo_2x.png",
       "fallback_kind": "official"
@@ -1454,7 +1454,7 @@
       ],
       "bytes": 6108,
       "kb": 6.0,
-      "lum": 176.9,
+      "lum": 175.8,
       "plate": "dark",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Tomb_Raider_Logo_2022.svg/500px-Tomb_Raider_Logo_2022.svg.png",
       "fallback_kind": "official"
